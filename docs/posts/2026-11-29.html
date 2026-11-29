@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College Board says hackers likely used ARTEX, the 12-year-old NFS2ROOT flaw gives remote root on Linux file servers, and UK MPs demand Anthropic&#x27;s unredacted METR report | Signal &amp; Shield</title>
+<meta name="description" content="The College Board disclosed a breach of its account and financial-aid systems that it believes involved the ARTEX AI framework. A critical Linux NFS server flaw now has a public exploit, official Q-Dir and DesktopOK downloads delivered a Python RAT, and pCloud and Hong Kong&#x27;s Octopus both confirmed attacks. In AI, a UK Commons committee asked Anthropic for a full safety report, Japan outlined penalties for its AI law, SAP is weighing at least 10,000 AI-driven job cuts, and Musk said Google wants more SpaceX compute.">
+<link rel="canonical" href="https://l1ght41.github.io/cyber-ai-briefing/posts/2026-11-29.html">
+<meta property="og:title" content="College Board says hackers likely used ARTEX, the 12-year-old NFS2ROOT flaw gives remote root on Linux file servers, and UK MPs demand Anthropic&#x27;s unredacted METR report | Signal &amp; Shield">
+<meta property="og:description" content="The College Board disclosed a breach of its account and financial-aid systems that it believes involved the ARTEX AI framework. A critical Linux NFS server flaw now has a public exploit, official Q-Dir and DesktopOK downloads delivered a Python RAT, and pCloud and Hong Kong&#x27;s Octopus both confirmed attacks. In AI, a UK Commons committee asked Anthropic for a full safety report, Japan outlined penalties for its AI law, SAP is weighing at least 10,000 AI-driven job cuts, and Musk said Google wants more SpaceX compute.">
+<meta property="og:type" content="article">
+<link rel="alternate" type="application/rss+xml" title="Signal & Shield" href="../feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316181d'/%3E%3Cpath d='M16 6l8 3v6c0 5-3.4 8.8-8 11-4.6-2.2-8-6-8-11V9z' fill='none' stroke='%23e8590c' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="brand" href="../index.html" aria-label="Signal & Shield home">
+      <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M16 4l10 3.6v7.2c0 6-4.2 10.6-10 13.2C10.2 25.4 6 20.8 6 14.8V7.6z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M11 16h3l2-4 2 8 2-4h1" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Signal & Shield</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="../index.html">Briefings</a>
+      <a href="../archive.html">Archive</a>
+      <a href="../about.html">About</a>
+      <a class="nav-cta" href="https://simon-boadi-cybersecurity.pplx.app">Portfolio</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+<p class="kicker">Daily briefing &middot; <time datetime="2026-11-29">Sunday, November 29, 2026</time></p>
+<h1 class="post-title">College Board says hackers likely used ARTEX, the 12-year-old NFS2ROOT flaw gives remote root on Linux file servers, and UK MPs demand Anthropic&#x27;s unredacted METR report</h1>
+<p class="lede">The College Board disclosed a breach of its account and financial-aid systems that it believes involved the ARTEX AI framework. A critical Linux NFS server flaw now has a public exploit, official Q-Dir and DesktopOK downloads delivered a Python RAT, and pCloud and Hong Kong&#x27;s Octopus both confirmed attacks. In AI, a UK Commons committee asked Anthropic for a full safety report, Japan outlined penalties for its AI law, SAP is weighing at least 10,000 AI-driven job cuts, and Musk said Google wants more SpaceX compute.</p>
+<section class="desk desk-cyber" aria-labelledby="h-cyber">
+  <h2 id="h-cyber"><span class="tag tag-cyber">Cybersecurity</span><span class="count">5 stories</span></h2>
+  <article class="item">
+  <div class="item-num">01</div>
+  <div class="item-body">
+    <h3>College Board breach exposed account data, and the organization says ARTEX was likely used</h3>
+    <p>The College Board told Reuters that hackers accessed systems used to create accounts and submit financial aid applications, exposing names and email addresses for a small subset of users and allowing some password resets. A spokesperson said preliminary findings suggest the attackers used ARTEX, the open-source AI attack framework. The organization says it found no evidence of access to test scores or content, and it has paused new account creation while it assesses the impact on CSS Profile users.</p>
+    <p class="why"><strong>Why it matters</strong> This is one of the first victims to publicly link a breach to ARTEX. Monitor account-recovery and password-reset flows for automated abuse, and rate-limit them.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/" rel="noopener" target="_blank">Reuters</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">02</div>
+  <div class="item-body">
+    <h3>NFS2ROOT: a 12-year-old Linux NFS server flaw allows unauthenticated remote root</h3>
+    <p>CVE-2026-99362 (CVSS 9.8) is a pre-authentication heap overflow in the Linux kernel NFS server (nfsd) that dates back to kernel 3.16. Hosts serving NFSv4.1 or 4.2 on a reachable TCP port 2049 are affected. OpenSec, which named the flaw, has published a full remote-root exploit. Fixed kernels include 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.117, 6.18.61 and 7.3.2, and BleepingComputer reports no exploitation in the wild so far.</p>
+    <p class="why"><strong>Why it matters</strong> File servers, NAS devices and storage nodes are exposed if port 2049 is reachable. Patch and reboot, and until then block 2049 from untrusted networks.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/" rel="noopener" target="_blank">BleepingComputer</a>, <a href="https://openwall.com/lists/oss-security/2026/11/28/2" rel="noopener" target="_blank">oss-security</a>, <a href="https://www.heise.de/en/news/Critical-vulnerability-in-Linux-s-NFS-server-11540633.html" rel="noopener" target="_blank">heise online</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">03</div>
+  <div class="item-body">
+    <h3>Official Q-Dir and DesktopOK downloads were tampered with to install a Python RAT</h3>
+    <p>AhnLab&#x27;s ASEC says some installers for the Windows utilities Q-Dir and DesktopOK on the official SoftwareOK site were modified to quietly install a Python remote access trojan while launching the real program. Both direct downloads and updates of existing installs were affected. Confirmed tampered versions are Q-Dir 12.83.0.0 through 12.85.0.0 and DesktopOK 12.82.0.0 and 12.85.0.0. The RAT persists through a scheduled task and can run commands, transfer files and take screenshots.</p>
+    <p class="why"><strong>Why it matters</strong> These tools are popular with admins, which makes them valuable footholds. Check installer hashes against ASEC&#x27;s list and treat matching machines as compromised, because uninstalling the app does not remove the RAT.</p>
+    <p class="sources"><span>Sources</span> <a href="https://asec.ahnlab.com/en/96827/" rel="noopener" target="_blank">AhnLab ASEC</a>, <a href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-Windows-utilities-compromised-to-push-Python-rat/" rel="noopener" target="_blank">BleepingComputer</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">04</div>
+  <div class="item-body">
+    <h3>pCloud confirms an attack on its pCloud Pass password manager</h3>
+    <p>pCloud says a cyberattack on pCloud Pass was quickly contained but exposed a small number of user email addresses and led to login attempts. That explains the new-device alerts many users received, some with two-factor authentication enabled. The company says vault contents are encrypted with users&#x27; master passwords and were not compromised, and that its cloud storage was not affected. pCloud has not said how the attackers got in or whether encrypted vaults were accessed.</p>
+    <p class="why"><strong>Why it matters</strong> Several password managers have reported incidents this month. Users should review connected devices from inside the app rather than through email links, and watch for phishing that asks for master passwords.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/" rel="noopener" target="_blank">BleepingComputer</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">05</div>
+  <div class="item-body">
+    <h3>Hong Kong&#x27;s Octopus payment system hit by a cyberattack affecting about 29,500 records</h3>
+    <p>Octopus said it detected an attack on its systems on the morning of November 27 that could affect personal information of about 7,500 customers and 22,000 merchants, according to the South China Morning Post. Customer data could include names, photos and automatic add-value details such as bank codes, while merchant data covers contact names, job titles, emails and phone numbers. Octopus says no credit card or bank account details were affected. The attack follows recent incidents at Aeon Credit Service and a government SmartPLAY app.</p>
+    <p class="why"><strong>Why it matters</strong> Several Hong Kong consumer finance and public services have been hit in quick succession. Affected users should expect targeted phishing that uses their real account details.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376062/aeon-sets-cardless-payment-limit-0-customers-affected-cyber-attack" rel="noopener" target="_blank">South China Morning Post</a>, <a href="https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/" rel="noopener" target="_blank">DataBreaches.net</a></p>
+  </div>
+</article>
+</section>
+<section class="desk desk-ai" aria-labelledby="h-ai">
+  <h2 id="h-ai"><span class="tag tag-ai">AI & Tech</span><span class="count">4 stories</span></h2>
+  <article class="item">
+  <div class="item-num">01</div>
+  <div class="item-body">
+    <h3>UK Commons committee asks Anthropic for the unredacted METR report on AI R&amp;D acceleration</h3>
+    <p>Liam Byrne, chair of the House of Commons Business, Innovation, Science and Trade Committee, wrote to Anthropic on November 27 asking for a full, unredacted copy of METR&#x27;s November 5 report on how AI is accelerating research at the company. He also asked Anthropic to explain the basis for the redactions. METR has said publicly that Anthropic removed much of the evidence it considered most informative. The committee asked for a response by December 4.</p>
+    <p class="why"><strong>Why it matters</strong> Third-party safety evaluations carry less weight when the developer controls what gets published. Expect more pressure on labs to give regulators the unredacted versions.</p>
+    <p class="sources"><span>Sources</span> <a href="https://committees.parliament.uk/publications/56062/standard/pdf/" rel="noopener" target="_blank">UK Parliament (committee letter)</a>, <a href="https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/" rel="noopener" target="_blank">The Decoder</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">02</div>
+  <div class="item-body">
+    <h3>Japan outlines amendments that would add penalties and cyber duties to its AI law</h3>
+    <p>A Japanese government AI strategy panel outlined a draft bill to amend the 2025 AI law, which so far relies mostly on guidance. According to Jiji Press, the draft would require providers of advanced AI services to take steps to prevent cyberattacks and AI operators to report serious incidents to the government. It would also let the state issue recommendations and orders and penalize companies that ignore them. The government wants to finalize the bill and submit it to parliament.</p>
+    <p class="why"><strong>Why it matters</strong> Japan is moving from voluntary guidance to enforceable duties, which would apply to foreign providers serving Japanese users. Compliance teams should track incident-reporting requirements.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/" rel="noopener" target="_blank">The Japan Times (Jiji)</a>, <a href="https://www.nippon.com/en/articles/-/58131" rel="noopener" target="_blank">Nippon.com (Jiji)</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">03</div>
+  <div class="item-body">
+    <h3>SAP weighs at least 10,000 job cuts in an AI-driven restructuring</h3>
+    <p>Bloomberg reported that SAP is preparing to eliminate at least 10,000 positions, or at least 9 percent of its workforce, to reshape its software business for AI, and that the number could change after labor negotiations. Reuters separately reported, citing two people familiar with the matter, that SAP is preparing to cut a sizeable number of jobs. According to CNBC, SAP said no decisions have been made on further measures.</p>
+    <p class="why"><strong>Why it matters</strong> Large software vendors are reorganizing around AI, following cuts at Oracle and Microsoft. SAP customers should watch for changes to support and product roadmaps.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/business/world-at-work/sap-seeks-cut-sizeable-number-jobs-sources-say-2026-11-27/" rel="noopener" target="_blank">Reuters</a>, <a href="https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html" rel="noopener" target="_blank">CNBC</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">04</div>
+  <div class="item-body">
+    <h3>Musk says Google wants to rent more compute from SpaceX</h3>
+    <p>Elon Musk said on X that Google has expressed interest in renting more computing capacity from SpaceX, without giving details. Reuters notes that Google already pays SpaceX $920 million a month from October 2026 to June 2029 for about 110,000 Nvidia GPUs and related hardware. Google has not publicly confirmed any expansion.</p>
+    <p class="why"><strong>Why it matters</strong> Even the largest clouds are renting outside GPU capacity to meet AI demand. Enterprises should expect tight capacity and plan multi-provider strategies.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/" rel="noopener" target="_blank">Reuters</a></p>
+  </div>
+</article>
+</section>
+<aside class="takeaway"><h2>The takeaway</h2><p>Attackers keep going after the paths people trust most: official download sites, password reset flows and long-standing kernel services. Verify installer hashes, rate-limit account recovery, and close network ports that do not need to be reachable before the next exploit lands.</p></aside>
+<nav class="post-nav" aria-label="Briefing navigation"><a class="older" href="2026-11-28.html">Older: Saturday, November 28, 2026 &rarr;</a></nav>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>Signal & Shield &middot; A daily briefing on cybersecurity and AI, by Simon Boadi.</p>
+    <p><a href="https://simon-boadi-cybersecurity.pplx.app">Portfolio</a> &middot; <a href="../feed.xml">RSS</a> &middot; Summaries link to original reporting; read the sources for full detail.</p>
+  </div>
+</footer>
+</body>
+</html>

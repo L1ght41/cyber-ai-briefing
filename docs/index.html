@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Signal &amp; Shield | Daily cybersecurity &amp; AI briefing</title>
-<meta name="description" content="Reuters reports that intruders reached the control plane of the Air Force&#x27;s flagship cloud platform. SAP is investigating reported theft of employee GitHub tokens, Colorado and Barclays disclosed breaches of identity documents and Social Security numbers, and CISA added two GeoServer flaws to its exploited list. In AI and tech, state attorneys general are fighting the auction of Character.AI user chats, OpenAI countersued Apple, the FCC cleared SpaceX&#x27;s Starmind orbital compute constellation, and Bloomberg found Blackwell hardware at a Shanghai data center.">
+<meta name="description" content="The College Board disclosed a breach of its account and financial-aid systems that it believes involved the ARTEX AI framework. A critical Linux NFS server flaw now has a public exploit, official Q-Dir and DesktopOK downloads delivered a Python RAT, and pCloud and Hong Kong&#x27;s Octopus both confirmed attacks. In AI, a UK Commons committee asked Anthropic for a full safety report, Japan outlined penalties for its AI law, SAP is weighing at least 10,000 AI-driven job cuts, and Musk said Google wants more SpaceX compute.">
 <link rel="canonical" href="https://l1ght41.github.io/cyber-ai-briefing/">
 <meta property="og:title" content="Signal &amp; Shield | Daily cybersecurity &amp; AI briefing">
-<meta property="og:description" content="Reuters reports that intruders reached the control plane of the Air Force&#x27;s flagship cloud platform. SAP is investigating reported theft of employee GitHub tokens, Colorado and Barclays disclosed breaches of identity documents and Social Security numbers, and CISA added two GeoServer flaws to its exploited list. In AI and tech, state attorneys general are fighting the auction of Character.AI user chats, OpenAI countersued Apple, the FCC cleared SpaceX&#x27;s Starmind orbital compute constellation, and Bloomberg found Blackwell hardware at a Shanghai data center.">
+<meta property="og:description" content="The College Board disclosed a breach of its account and financial-aid systems that it believes involved the ARTEX AI framework. A critical Linux NFS server flaw now has a public exploit, official Q-Dir and DesktopOK downloads delivered a Python RAT, and pCloud and Hong Kong&#x27;s Octopus both confirmed attacks. In AI, a UK Commons committee asked Anthropic for a full safety report, Japan outlined penalties for its AI law, SAP is weighing at least 10,000 AI-driven job cuts, and Musk said Google wants more SpaceX compute.">
 <meta property="og:type" content="article">
 <link rel="alternate" type="application/rss+xml" title="Signal & Shield" href="feed.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316181d'/%3E%3Cpath d='M16 6l8 3v6c0 5-3.4 8.8-8 11-4.6-2.2-8-6-8-11V9z' fill='none' stroke='%23e8590c' stroke-width='2.4'/%3E%3C/svg%3E">
@@ -35,10 +35,10 @@
 <main id="main">
 <section class="hero">
   <div class="wrap">
-    <p class="kicker">Today's briefing &middot; <time datetime="2026-11-28">Saturday, November 28, 2026</time></p>
-    <h1><a href="posts/2026-11-28.html">Hackers breach the US Air Force&#x27;s Cloud One platform, SAP confirms a GitHub incident, and 42 states move to block the sale of Character.AI chats</a></h1>
-    <p class="lede">Reuters reports that intruders reached the control plane of the Air Force&#x27;s flagship cloud platform. SAP is investigating reported theft of employee GitHub tokens, Colorado and Barclays disclosed breaches of identity documents and Social Security numbers, and CISA added two GeoServer flaws to its exploited list. In AI and tech, state attorneys general are fighting the auction of Character.AI user chats, OpenAI countersued Apple, the FCC cleared SpaceX&#x27;s Starmind orbital compute constellation, and Bloomberg found Blackwell hardware at a Shanghai data center.</p>
-    <p><a class="btn" href="posts/2026-11-28.html">Read today's briefing</a></p>
+    <p class="kicker">Today's briefing &middot; <time datetime="2026-11-29">Sunday, November 29, 2026</time></p>
+    <h1><a href="posts/2026-11-29.html">College Board says hackers likely used ARTEX, the 12-year-old NFS2ROOT flaw gives remote root on Linux file servers, and UK MPs demand Anthropic&#x27;s unredacted METR report</a></h1>
+    <p class="lede">The College Board disclosed a breach of its account and financial-aid systems that it believes involved the ARTEX AI framework. A critical Linux NFS server flaw now has a public exploit, official Q-Dir and DesktopOK downloads delivered a Python RAT, and pCloud and Hong Kong&#x27;s Octopus both confirmed attacks. In AI, a UK Commons committee asked Anthropic for a full safety report, Japan outlined penalties for its AI law, SAP is weighing at least 10,000 AI-driven job cuts, and Musk said Google wants more SpaceX compute.</p>
+    <p><a class="btn" href="posts/2026-11-29.html">Read today's briefing</a></p>
   </div>
 </section>
 <div class="wrap narrow">
@@ -47,42 +47,42 @@
   <article class="item">
   <div class="item-num">01</div>
   <div class="item-body">
-    <h3>Hackers breach the US Air Force&#x27;s Cloud One computing platform, Reuters reports</h3>
-    <p>Reuters, citing people familiar with the matter, reports that hackers breached Cloud One, the Air Force&#x27;s flagship cloud platform, and one source said they exploited a software vulnerability to reach its control plane. The intrusion was found within roughly the past month during upgrade work. Migrations were paused, updates to applications already on the platform were blocked, and some administrators lost their rights. Reuters could not identify the attackers or confirm whether data was stolen, and US Cyber Command was called in to assess the damage.</p>
-    <p class="why"><strong>Why it matters</strong> Control-plane access to a shared cloud platform puts every tenant application at risk. Teams running multi-tenant platforms should audit control-plane exposure and administrative paths, not just workload security.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/" rel="noopener" target="_blank">Reuters</a></p>
+    <h3>College Board breach exposed account data, and the organization says ARTEX was likely used</h3>
+    <p>The College Board told Reuters that hackers accessed systems used to create accounts and submit financial aid applications, exposing names and email addresses for a small subset of users and allowing some password resets. A spokesperson said preliminary findings suggest the attackers used ARTEX, the open-source AI attack framework. The organization says it found no evidence of access to test scores or content, and it has paused new account creation while it assesses the impact on CSS Profile users.</p>
+    <p class="why"><strong>Why it matters</strong> This is one of the first victims to publicly link a breach to ARTEX. Monitor account-recovery and password-reset flows for automated abuse, and rate-limit them.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/" rel="noopener" target="_blank">Reuters</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">02</div>
   <div class="item-body">
-    <h3>SAP confirms a security incident after reported theft of employee GitHub tokens</h3>
-    <p>SAP confirmed it is investigating suspicious activity after Der Spiegel reported that attackers stole employee authentication tokens and used them to copy and alter source code on GitHub. SAP says it has found no evidence so far of unauthorized access to customer business data. According to SecurityWeek, SAP replaced signing keys, restricted GitHub access and suspended automated development operations. No report says tampered code reached customer software.</p>
-    <p class="why"><strong>Why it matters</strong> This is the second large company this week to report a breach that started with stolen GitHub credentials. Short-lived, scoped tokens and signed commits limit how far a single stolen token can go.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/" rel="noopener" target="_blank">SecurityWeek</a>, <a href="https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/" rel="noopener" target="_blank">BleepingComputer</a></p>
+    <h3>NFS2ROOT: a 12-year-old Linux NFS server flaw allows unauthenticated remote root</h3>
+    <p>CVE-2026-99362 (CVSS 9.8) is a pre-authentication heap overflow in the Linux kernel NFS server (nfsd) that dates back to kernel 3.16. Hosts serving NFSv4.1 or 4.2 on a reachable TCP port 2049 are affected. OpenSec, which named the flaw, has published a full remote-root exploit. Fixed kernels include 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.117, 6.18.61 and 7.3.2, and BleepingComputer reports no exploitation in the wild so far.</p>
+    <p class="why"><strong>Why it matters</strong> File servers, NAS devices and storage nodes are exposed if port 2049 is reachable. Patch and reboot, and until then block 2049 from untrusted networks.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/" rel="noopener" target="_blank">BleepingComputer</a>, <a href="https://openwall.com/lists/oss-security/2026/11/28/2" rel="noopener" target="_blank">oss-security</a>, <a href="https://www.heise.de/en/news/Critical-vulnerability-in-Linux-s-NFS-server-11540633.html" rel="noopener" target="_blank">heise online</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">03</div>
   <div class="item-body">
-    <h3>myColorado app breach exposed uploaded passports and IDs for about 100,000 users</h3>
-    <p>Colorado&#x27;s Office of Information Technology says an unauthorized user accessed documents uploaded to the myColorado app, including PDFs and photos of passports, vehicle registrations and insurance cards. The state estimates about 100,000 of the app&#x27;s roughly 2.1 million users are affected and says payment information was not involved. The app was taken offline on November 18 after automated threat detection flagged unusual activity, and 9NEWS reports that notices to affected users are now expected Monday.</p>
-    <p class="why"><strong>Why it matters</strong> Apps that store images of identity documents are high-value targets. Affected residents should watch for identity fraud, and builders should question whether full document images need to be kept at all.</p>
-    <p class="sources"><span>Sources</span> <a href="https://mycolorado.state.co.us/" rel="noopener" target="_blank">myColorado (State of Colorado)</a>, <a href="https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/" rel="noopener" target="_blank">SecurityWeek</a>, <a href="https://www.9news.com/article/money/consumer/state-delays-mycolorado-breach-notices-to-monday-says-accessed-files-were-encrypted/73-c2df399a-1991-40cf-a201-358ce65aa669" rel="noopener" target="_blank">9NEWS</a></p>
+    <h3>Official Q-Dir and DesktopOK downloads were tampered with to install a Python RAT</h3>
+    <p>AhnLab&#x27;s ASEC says some installers for the Windows utilities Q-Dir and DesktopOK on the official SoftwareOK site were modified to quietly install a Python remote access trojan while launching the real program. Both direct downloads and updates of existing installs were affected. Confirmed tampered versions are Q-Dir 12.83.0.0 through 12.85.0.0 and DesktopOK 12.82.0.0 and 12.85.0.0. The RAT persists through a scheduled task and can run commands, transfer files and take screenshots.</p>
+    <p class="why"><strong>Why it matters</strong> These tools are popular with admins, which makes them valuable footholds. Check installer hashes against ASEC&#x27;s list and treat matching machines as compromised, because uninstalling the app does not remove the RAT.</p>
+    <p class="sources"><span>Sources</span> <a href="https://asec.ahnlab.com/en/96827/" rel="noopener" target="_blank">AhnLab ASEC</a>, <a href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-Windows-utilities-compromised-to-push-Python-rat/" rel="noopener" target="_blank">BleepingComputer</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">04</div>
   <div class="item-body">
-    <h3>Barclays US card unit says an intruder took applicants&#x27; Social Security numbers</h3>
-    <p>Barclays Bank Delaware says it detected suspicious activity on November 4 in the online tool credit card applicants use to check their application status. Its notice says an unauthorized third party got into the system and took names, contact details, birth dates and Social Security numbers tied to applications. The bank says existing accounts were not affected.</p>
-    <p class="why"><strong>Why it matters</strong> Low-profile status-check tools are often less protected than core banking apps but can still reach sensitive records. Inventory these side doors and limit what data they can return.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.mass.gov/doc/2026-2098-barclays-bank-delaware/download" rel="noopener" target="_blank">Massachusetts Office of Consumer Affairs (notice letter)</a></p>
+    <h3>pCloud confirms an attack on its pCloud Pass password manager</h3>
+    <p>pCloud says a cyberattack on pCloud Pass was quickly contained but exposed a small number of user email addresses and led to login attempts. That explains the new-device alerts many users received, some with two-factor authentication enabled. The company says vault contents are encrypted with users&#x27; master passwords and were not compromised, and that its cloud storage was not affected. pCloud has not said how the attackers got in or whether encrypted vaults were accessed.</p>
+    <p class="why"><strong>Why it matters</strong> Several password managers have reported incidents this month. Users should review connected devices from inside the app rather than through email links, and watch for phishing that asks for master passwords.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/" rel="noopener" target="_blank">BleepingComputer</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">05</div>
   <div class="item-body">
-    <h3>CISA adds two exploited GeoServer flaws and the new Drupal bug to its KEV catalog</h3>
-    <p>On November 27, CISA added three vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation. They are CVE-2026-120705, an XML injection flaw in OSGeo GeoServer, CVE-2026-129243, an incorrect authorization flaw in GeoServer, and CVE-2026-136716 in Drupal core, the installer flaw covered here yesterday.</p>
-    <p class="why"><strong>Why it matters</strong> GeoServer is common in government and utility mapping systems and is often exposed to the internet. Patch it, or at least restrict access to it, now.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog" rel="noopener" target="_blank">CISA</a></p>
+    <h3>Hong Kong&#x27;s Octopus payment system hit by a cyberattack affecting about 29,500 records</h3>
+    <p>Octopus said it detected an attack on its systems on the morning of November 27 that could affect personal information of about 7,500 customers and 22,000 merchants, according to the South China Morning Post. Customer data could include names, photos and automatic add-value details such as bank codes, while merchant data covers contact names, job titles, emails and phone numbers. Octopus says no credit card or bank account details were affected. The attack follows recent incidents at Aeon Credit Service and a government SmartPLAY app.</p>
+    <p class="why"><strong>Why it matters</strong> Several Hong Kong consumer finance and public services have been hit in quick succession. Affected users should expect targeted phishing that uses their real account details.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376062/aeon-sets-cardless-payment-limit-0-customers-affected-cyber-attack" rel="noopener" target="_blank">South China Morning Post</a>, <a href="https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/" rel="noopener" target="_blank">DataBreaches.net</a></p>
   </div>
 </article>
 </section>
@@ -91,40 +91,44 @@
   <article class="item">
   <div class="item-num">01</div>
   <div class="item-body">
-    <h3>42 state attorneys general move to block the auction of Character.AI user chats</h3>
-    <p>A bipartisan coalition of 42 attorneys general asked the bankruptcy court to reject Character.AI&#x27;s planned December 1 sale of its platform and the chat histories of more than 21 million US accounts, over 2.1 million of them registered to minors. According to California&#x27;s attorney general, the sale would also include IP addresses and other metadata. The states say the plan has no requirement that a buyer honor the existing privacy policy. They want any sale to exclude children&#x27;s chats and include user protections.</p>
-    <p class="why"><strong>Why it matters</strong> Conversations with AI chatbots are becoming assets that can change hands in bankruptcy. Companies should treat chat logs as sensitive data with defined retention and deletion rules.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.oag.ca.gov/news/press-releases/attorney-general-bonta-opposes-asset-sale-characterai-amid-child-safety-concerns" rel="noopener" target="_blank">California Attorney General</a>, <a href="https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats" rel="noopener" target="_blank">The Verge</a></p>
+    <h3>UK Commons committee asks Anthropic for the unredacted METR report on AI R&amp;D acceleration</h3>
+    <p>Liam Byrne, chair of the House of Commons Business, Innovation, Science and Trade Committee, wrote to Anthropic on November 27 asking for a full, unredacted copy of METR&#x27;s November 5 report on how AI is accelerating research at the company. He also asked Anthropic to explain the basis for the redactions. METR has said publicly that Anthropic removed much of the evidence it considered most informative. The committee asked for a response by December 4.</p>
+    <p class="why"><strong>Why it matters</strong> Third-party safety evaluations carry less weight when the developer controls what gets published. Expect more pressure on labs to give regulators the unredacted versions.</p>
+    <p class="sources"><span>Sources</span> <a href="https://committees.parliament.uk/publications/56062/standard/pdf/" rel="noopener" target="_blank">UK Parliament (committee letter)</a>, <a href="https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/" rel="noopener" target="_blank">The Decoder</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">02</div>
   <div class="item-body">
-    <h3>OpenAI countersues Apple over trade secrets and pressure on shared suppliers</h3>
-    <p>OpenAI filed counterclaims in California federal court on Friday, accusing Apple of obtaining its trade secrets through a rehired former employee and of discouraging hardware suppliers from working on OpenAI devices. The filing follows Apple&#x27;s July lawsuit accusing OpenAI and two former Apple employees of misappropriating its trade secrets. According to Le Monde, the filing says one supplier moved OpenAI&#x27;s production to a night shift to avoid Apple seeing it.</p>
-    <p class="why"><strong>Why it matters</strong> The dispute shows how contested the AI hardware supply chain has become. Expect more scrutiny of employee moves and supplier agreements between AI labs and device makers.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/" rel="noopener" target="_blank">Reuters</a>, <a href="https://www.lemonde.fr/en/pixels/article/2026/11/28/openai-countersues-apple-in-dispute-over-trade-secret-thefts_6790291_13.html" rel="noopener" target="_blank">Le Monde</a></p>
+    <h3>Japan outlines amendments that would add penalties and cyber duties to its AI law</h3>
+    <p>A Japanese government AI strategy panel outlined a draft bill to amend the 2025 AI law, which so far relies mostly on guidance. According to Jiji Press, the draft would require providers of advanced AI services to take steps to prevent cyberattacks and AI operators to report serious incidents to the government. It would also let the state issue recommendations and orders and penalize companies that ignore them. The government wants to finalize the bill and submit it to parliament.</p>
+    <p class="why"><strong>Why it matters</strong> Japan is moving from voluntary guidance to enforceable duties, which would apply to foreign providers serving Japanese users. Compliance teams should track incident-reporting requirements.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/" rel="noopener" target="_blank">The Japan Times (Jiji)</a>, <a href="https://www.nippon.com/en/articles/-/58131" rel="noopener" target="_blank">Nippon.com (Jiji)</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">03</div>
   <div class="item-body">
-    <h3>FCC authorizes SpaceX to deploy up to 1 million Starmind orbital compute satellites</h3>
-    <p>The FCC granted SpaceX conditional authorization for Starmind, a constellation of up to 1 million satellites meant to work as orbital data centers for AI computing. According to NBC News, SpaceX must begin deployment by November 2033, reach 100,000 satellites by November 2035 and 50 percent by November 2038. AP reports that some scientists are skeptical of the plan.</p>
-    <p class="why"><strong>Why it matters</strong> This is a regulatory first for space-based AI compute, though deployment is years away. Space safety and data-sovereignty questions will follow it.</p>
-    <p class="sources"><span>Sources</span> <a href="https://apnews.com/article/b9897fe06f851ffaf92fd304ae69075c" rel="noopener" target="_blank">AP</a>, <a href="https://www.nbcnews.com/science/space/spacex-fcc-authorizes-1-million-satellites-data-centers-space-rcna611341" rel="noopener" target="_blank">NBC News</a>, <a href="https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/" rel="noopener" target="_blank">Ars Technica</a></p>
+    <h3>SAP weighs at least 10,000 job cuts in an AI-driven restructuring</h3>
+    <p>Bloomberg reported that SAP is preparing to eliminate at least 10,000 positions, or at least 9 percent of its workforce, to reshape its software business for AI, and that the number could change after labor negotiations. Reuters separately reported, citing two people familiar with the matter, that SAP is preparing to cut a sizeable number of jobs. According to CNBC, SAP said no decisions have been made on further measures.</p>
+    <p class="why"><strong>Why it matters</strong> Large software vendors are reorganizing around AI, following cuts at Oracle and Microsoft. SAP customers should watch for changes to support and product roadmaps.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/business/world-at-work/sap-seeks-cut-sizeable-number-jobs-sources-say-2026-11-27/" rel="noopener" target="_blank">Reuters</a>, <a href="https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html" rel="noopener" target="_blank">CNBC</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">04</div>
   <div class="item-body">
-    <h3>Bloomberg finds Nvidia Blackwell hardware at a Shanghai data center tied to Alice Huang</h3>
-    <p>Bloomberg reports that two Chinese firms installed Nvidia Blackwell hardware, including a GB300 NVL72 rack, at the Yangtze River Delta Project data center in Shanghai, according to documents filed with Chinese regulators. One of the firms offered the rack as collateral for a 96 million yuan loan. By checking the serial number, Bloomberg traced the rack to Taiwan&#x27;s Gigabyte. Blackwell chips have never been legal to ship to China without a US license.</p>
-    <p class="why"><strong>Why it matters</strong> The report helps explain why Washington is tightening controls on Southeast Asian routes. Hardware vendors and cloud resellers should expect tougher end-use checks.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang" rel="noopener" target="_blank">Bloomberg</a></p>
+    <h3>Musk says Google wants to rent more compute from SpaceX</h3>
+    <p>Elon Musk said on X that Google has expressed interest in renting more computing capacity from SpaceX, without giving details. Reuters notes that Google already pays SpaceX $920 million a month from October 2026 to June 2029 for about 110,000 Nvidia GPUs and related hardware. Google has not publicly confirmed any expansion.</p>
+    <p class="why"><strong>Why it matters</strong> Even the largest clouds are renting outside GPU capacity to meet AI demand. Enterprises should expect tight capacity and plan multi-provider strategies.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/" rel="noopener" target="_blank">Reuters</a></p>
   </div>
 </article>
 </section>
-<aside class="takeaway"><h2>The takeaway</h2><p>Most of today&#x27;s incidents came through side doors: a cloud control plane, developer tokens, a document locker and an application-status page. Map these secondary access paths, use short-lived and scoped credentials, and hold less sensitive data where you can.</p></aside>
+<aside class="takeaway"><h2>The takeaway</h2><p>Attackers keep going after the paths people trust most: official download sites, password reset flows and long-standing kernel services. Verify installer hashes, rate-limit account recovery, and close network ports that do not need to be reachable before the next exploit lands.</p></aside>
 </div>
 <section class="recent"><div class="wrap"><h2 class="section-title">Recent briefings</h2><div class="grid"><article class="card">
+  <p class="kicker"><time datetime="2026-11-28">Saturday, November 28, 2026</time></p>
+  <h3><a href="posts/2026-11-28.html">Hackers breach the US Air Force&#x27;s Cloud One platform, SAP confirms a GitHub incident, and 42 states move to block the sale of Character.AI chats</a></h3>
+  <ul><li>Hackers breach the US Air Force&#x27;s Cloud One computing platform, Reuters reports</li><li>SAP confirms a security incident after reported theft of employee GitHub tokens</li><li>42 state attorneys general move to block the auction of Character.AI user chats</li><li>OpenAI countersues Apple over trade secrets and pressure on shared suppliers</li></ul>
+</article><article class="card">
   <p class="kicker"><time datetime="2026-11-27">Friday, November 27, 2026</time></p>
   <h3><a href="posts/2026-11-27.html">Drupal&#x27;s installer patch leaves a second exploited gap, Microsoft says Salt Typhoon has adopted ARTEX, and Google sets new rules for AI agents in Workspace</a></h3>
   <ul><li>Drupal warns a second installer flaw is being exploited after last week&#x27;s fix</li><li>Microsoft names Salt Typhoon and North Korean groups among ARTEX users</li><li>Google will require AI agents to reach Workspace data through its MCP servers or CLI</li><li>UK financial regulator says Meta declined joint sandbox testing of its Muse agent</li></ul>
