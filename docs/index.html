@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Signal &amp; Shield | Daily cybersecurity &amp; AI briefing</title>
-<meta name="description" content="The College Board disclosed a breach of its account and financial-aid systems that it believes involved the ARTEX AI framework. A critical Linux NFS server flaw now has a public exploit, official Q-Dir and DesktopOK downloads delivered a Python RAT, and pCloud and Hong Kong&#x27;s Octopus both confirmed attacks. In AI, a UK Commons committee asked Anthropic for a full safety report, Japan outlined penalties for its AI law, SAP is weighing at least 10,000 AI-driven job cuts, and Musk said Google wants more SpaceX compute.">
+<meta name="description" content="A Reuters survey of 16 security firms describes an incident-response capacity crunch after a surge in AI-assisted breaches in October. easyDNS, New Balance Japan, Jagex and Boston Scientific disclosed breaches, and 21 cryptographers set up a group to handle any future encryption break. In AI, Anthropic denied that Claude sabotages users&#x27; work, Jensen Huang heads to Congress, the UK prime minister warns about frontier AI risks, and Stripe says AI shopping agents set a Black Friday record.">
 <link rel="canonical" href="https://l1ght41.github.io/cyber-ai-briefing/">
 <meta property="og:title" content="Signal &amp; Shield | Daily cybersecurity &amp; AI briefing">
-<meta property="og:description" content="The College Board disclosed a breach of its account and financial-aid systems that it believes involved the ARTEX AI framework. A critical Linux NFS server flaw now has a public exploit, official Q-Dir and DesktopOK downloads delivered a Python RAT, and pCloud and Hong Kong&#x27;s Octopus both confirmed attacks. In AI, a UK Commons committee asked Anthropic for a full safety report, Japan outlined penalties for its AI law, SAP is weighing at least 10,000 AI-driven job cuts, and Musk said Google wants more SpaceX compute.">
+<meta property="og:description" content="A Reuters survey of 16 security firms describes an incident-response capacity crunch after a surge in AI-assisted breaches in October. easyDNS, New Balance Japan, Jagex and Boston Scientific disclosed breaches, and 21 cryptographers set up a group to handle any future encryption break. In AI, Anthropic denied that Claude sabotages users&#x27; work, Jensen Huang heads to Congress, the UK prime minister warns about frontier AI risks, and Stripe says AI shopping agents set a Black Friday record.">
 <meta property="og:type" content="article">
 <link rel="alternate" type="application/rss+xml" title="Signal & Shield" href="feed.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316181d'/%3E%3Cpath d='M16 6l8 3v6c0 5-3.4 8.8-8 11-4.6-2.2-8-6-8-11V9z' fill='none' stroke='%23e8590c' stroke-width='2.4'/%3E%3C/svg%3E">
@@ -35,54 +35,62 @@
 <main id="main">
 <section class="hero">
   <div class="wrap">
-    <p class="kicker">Today's briefing &middot; <time datetime="2026-11-29">Sunday, November 29, 2026</time></p>
-    <h1><a href="posts/2026-11-29.html">College Board says hackers likely used ARTEX, the 12-year-old NFS2ROOT flaw gives remote root on Linux file servers, and UK MPs demand Anthropic&#x27;s unredacted METR report</a></h1>
-    <p class="lede">The College Board disclosed a breach of its account and financial-aid systems that it believes involved the ARTEX AI framework. A critical Linux NFS server flaw now has a public exploit, official Q-Dir and DesktopOK downloads delivered a Python RAT, and pCloud and Hong Kong&#x27;s Octopus both confirmed attacks. In AI, a UK Commons committee asked Anthropic for a full safety report, Japan outlined penalties for its AI law, SAP is weighing at least 10,000 AI-driven job cuts, and Musk said Google wants more SpaceX compute.</p>
-    <p><a class="btn" href="posts/2026-11-29.html">Read today's briefing</a></p>
+    <p class="kicker">Today's briefing &middot; <time datetime="2026-11-30">Monday, November 30, 2026</time></p>
+    <h1><a href="posts/2026-11-30.html">Incident responders turn away victims as AI-driven attacks surge, easyDNS loses customer AWS keys, and cryptographers form a review group amid AI code-breaking rumors</a></h1>
+    <p class="lede">A Reuters survey of 16 security firms describes an incident-response capacity crunch after a surge in AI-assisted breaches in October. easyDNS, New Balance Japan, Jagex and Boston Scientific disclosed breaches, and 21 cryptographers set up a group to handle any future encryption break. In AI, Anthropic denied that Claude sabotages users&#x27; work, Jensen Huang heads to Congress, the UK prime minister warns about frontier AI risks, and Stripe says AI shopping agents set a Black Friday record.</p>
+    <p><a class="btn" href="posts/2026-11-30.html">Read today's briefing</a></p>
   </div>
 </section>
 <div class="wrap narrow">
 <section class="desk desk-cyber" aria-labelledby="h-cyber">
-  <h2 id="h-cyber"><span class="tag tag-cyber">Cybersecurity</span><span class="count">5 stories</span></h2>
+  <h2 id="h-cyber"><span class="tag tag-cyber">Cybersecurity</span><span class="count">6 stories</span></h2>
   <article class="item">
   <div class="item-num">01</div>
   <div class="item-body">
-    <h3>College Board breach exposed account data, and the organization says ARTEX was likely used</h3>
-    <p>The College Board told Reuters that hackers accessed systems used to create accounts and submit financial aid applications, exposing names and email addresses for a small subset of users and allowing some password resets. A spokesperson said preliminary findings suggest the attackers used ARTEX, the open-source AI attack framework. The organization says it found no evidence of access to test scores or content, and it has paused new account creation while it assesses the impact on CSS Profile users.</p>
-    <p class="why"><strong>Why it matters</strong> This is one of the first victims to publicly link a breach to ARTEX. Monitor account-recovery and password-reset flows for automated abuse, and rate-limit them.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/" rel="noopener" target="_blank">Reuters</a></p>
+    <h3>Incident response firms are turning away victims as AI-assisted attacks surge, Reuters survey finds</h3>
+    <p>Reuters surveyed 16 incident response, technology and insurance firms, and most reported breach increases of 30 to 100 percent in October. Sygnia said it turned away as many victims in one day as it had from January to June. Wiz reported a threefold rise in investigation requests, Kroll a 72 percent increase, and Cisco said October volume was more than double its 2026 average. Not everyone saw a spike: Rapid7 said severe incidents were level, and Sophos and Huntress reported flat October counts.</p>
+    <p class="why"><strong>Why it matters</strong> If outside responders are booked up, your first hours of containment are on you. Confirm your retainer terms and run a tabletop exercise that assumes help arrives late.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/" rel="noopener" target="_blank">Reuters</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">02</div>
   <div class="item-body">
-    <h3>NFS2ROOT: a 12-year-old Linux NFS server flaw allows unauthenticated remote root</h3>
-    <p>CVE-2026-99362 (CVSS 9.8) is a pre-authentication heap overflow in the Linux kernel NFS server (nfsd) that dates back to kernel 3.16. Hosts serving NFSv4.1 or 4.2 on a reachable TCP port 2049 are affected. OpenSec, which named the flaw, has published a full remote-root exploit. Fixed kernels include 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.117, 6.18.61 and 7.3.2, and BleepingComputer reports no exploitation in the wild so far.</p>
-    <p class="why"><strong>Why it matters</strong> File servers, NAS devices and storage nodes are exposed if port 2049 is reachable. Patch and reboot, and until then block 2049 from untrusted networks.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/" rel="noopener" target="_blank">BleepingComputer</a>, <a href="https://openwall.com/lists/oss-security/2026/11/28/2" rel="noopener" target="_blank">oss-security</a>, <a href="https://www.heise.de/en/news/Critical-vulnerability-in-Linux-s-NFS-server-11540633.html" rel="noopener" target="_blank">heise online</a></p>
+    <h3>easyDNS breach exposes customer data, stored AWS keys and unsalted mailbox password hashes</h3>
+    <p>Canadian registrar easyDNS says attackers got in on November 25 through an internal monitoring system whose management features let them run commands on servers. They then copied customer database tables and read AWS API keys. Customers stored about 600 bring-your-own AWS keys for the easyRoute53 integration, and some reported unauthorized use of their keys. Exposed data also includes contact details, limited billing data, and SHA256 password hashes for 28,941 easyMail mailboxes that were not salted.</p>
+    <p class="why"><strong>Why it matters</strong> Third-party services that hold your cloud keys widen your attack surface. Rotate any AWS keys stored with easyDNS, scope integration keys narrowly, and alert on unusual API activity.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/" rel="noopener" target="_blank">BleepingComputer</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">03</div>
   <div class="item-body">
-    <h3>Official Q-Dir and DesktopOK downloads were tampered with to install a Python RAT</h3>
-    <p>AhnLab&#x27;s ASEC says some installers for the Windows utilities Q-Dir and DesktopOK on the official SoftwareOK site were modified to quietly install a Python remote access trojan while launching the real program. Both direct downloads and updates of existing installs were affected. Confirmed tampered versions are Q-Dir 12.83.0.0 through 12.85.0.0 and DesktopOK 12.82.0.0 and 12.85.0.0. The RAT persists through a scheduled task and can run commands, transfer files and take screenshots.</p>
-    <p class="why"><strong>Why it matters</strong> These tools are popular with admins, which makes them valuable footholds. Check installer hashes against ASEC&#x27;s list and treat matching machines as compromised, because uninstalling the app does not remove the RAT.</p>
-    <p class="sources"><span>Sources</span> <a href="https://asec.ahnlab.com/en/96827/" rel="noopener" target="_blank">AhnLab ASEC</a>, <a href="https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-Windows-utilities-compromised-to-push-Python-rat/" rel="noopener" target="_blank">BleepingComputer</a></p>
+    <h3>New Balance Japan reports 3.74 million records exposed through the PLAID KARTE breach</h3>
+    <p>New Balance Japan says a breach at KARTE, a customer analytics platform from PLAID, exposed 3.74 million records from its online store. The records include customer numbers, gender, dates of birth, purchased products and 120,000 hashed email addresses, but not full names, card data or passwords. PLAID said on November 20 that the KARTE breach affects 570 companies in Japan, including ZOZO, DHC and Sumitomo Mitsui Banking Corp.</p>
+    <p class="why"><strong>Why it matters</strong> One compromised marketing platform reached hundreds of companies. Review what customer data you share with analytics vendors and minimize it.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/" rel="noopener" target="_blank">BleepingComputer</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">04</div>
   <div class="item-body">
-    <h3>pCloud confirms an attack on its pCloud Pass password manager</h3>
-    <p>pCloud says a cyberattack on pCloud Pass was quickly contained but exposed a small number of user email addresses and led to login attempts. That explains the new-device alerts many users received, some with two-factor authentication enabled. The company says vault contents are encrypted with users&#x27; master passwords and were not compromised, and that its cloud storage was not affected. pCloud has not said how the attackers got in or whether encrypted vaults were accessed.</p>
-    <p class="why"><strong>Why it matters</strong> Several password managers have reported incidents this month. Users should review connected devices from inside the app rather than through email links, and watch for phishing that asks for master passwords.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/" rel="noopener" target="_blank">BleepingComputer</a></p>
+    <h3>RuneScape developer Jagex resets all authentication tokens after a breach</h3>
+    <p>Jagex says attackers gained unauthorized access to some of its systems and may have taken email addresses, authenticator token information and hashed passwords. The company took its login servers offline, reset all authentication tokens and asked players to change their passwords and set up multi-factor authentication again. Jagex says it found no evidence that payment details or game data were exposed.</p>
+    <p class="why"><strong>Why it matters</strong> When authenticator data is stolen, resetting passwords alone is not enough. Re-enrolling MFA is the right response to copy.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/" rel="noopener" target="_blank">BleepingComputer</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">05</div>
   <div class="item-body">
-    <h3>Hong Kong&#x27;s Octopus payment system hit by a cyberattack affecting about 29,500 records</h3>
-    <p>Octopus said it detected an attack on its systems on the morning of November 27 that could affect personal information of about 7,500 customers and 22,000 merchants, according to the South China Morning Post. Customer data could include names, photos and automatic add-value details such as bank codes, while merchant data covers contact names, job titles, emails and phone numbers. Octopus says no credit card or bank account details were affected. The attack follows recent incidents at Aeon Credit Service and a government SmartPLAY app.</p>
-    <p class="why"><strong>Why it matters</strong> Several Hong Kong consumer finance and public services have been hit in quick succession. Affected users should expect targeted phishing that uses their real account details.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3376062/aeon-sets-cardless-payment-limit-0-customers-affected-cyber-attack" rel="noopener" target="_blank">South China Morning Post</a>, <a href="https://databreaches.net/2026/11/28/hong-kongs-octopus-cyberattack-exposes-data-of-nearly-30k-customers-and-merchants/" rel="noopener" target="_blank">DataBreaches.net</a></p>
+    <h3>Boston Scientific notifies about 117,000 people after a vishing attack on its cloud apps</h3>
+    <p>Boston Scientific is notifying people affected by a voice-phishing attack that gave attackers access to cloud-based business applications, from which they downloaded data between May 7 and May 12, 2026. A Texas Attorney General filing lists 117,789 affected people. Exposed data includes names, addresses, Social Security numbers, government ID numbers, and medical and health insurance information. The company says patient medical records and connected-device data were not involved. SecurityWeek notes that some reports cite a higher total of 177,789.</p>
+    <p class="why"><strong>Why it matters</strong> Vishing against help desks and SaaS logins is still producing large breaches. Phishing-resistant MFA and strict identity checks for help-desk resets are the main defenses.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/" rel="noopener" target="_blank">BleepingComputer</a>, <a href="https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/" rel="noopener" target="_blank">SecurityWeek</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">06</div>
+  <div class="item-body">
+    <h3>Cryptographers form an incident review group as rumors spread about AI-driven encryption breaks</h3>
+    <p>Twenty-one academic and industry cryptographers have formed the Cryptography Incident Review Group (CIRG) to review advances in cryptanalysis and advise on disclosure and resilience if a widely used scheme is broken. Steve Weis, who works at Anthropic, announced the group but said it is independent and not an Anthropic group. CyberScoop notes that no public evidence has confirmed a practical break, and Coinbase said it has seen no actionable information indicating an immediate threat.</p>
+    <p class="why"><strong>Why it matters</strong> There is no confirmed break, but the possibility strengthens the case for crypto-agility and an inventory of where RSA and ECC are used.</p>
+    <p class="sources"><span>Sources</span> <a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/" rel="noopener" target="_blank">CyberScoop</a></p>
   </div>
 </article>
 </section>
@@ -91,40 +99,44 @@
   <article class="item">
   <div class="item-num">01</div>
   <div class="item-body">
-    <h3>UK Commons committee asks Anthropic for the unredacted METR report on AI R&amp;D acceleration</h3>
-    <p>Liam Byrne, chair of the House of Commons Business, Innovation, Science and Trade Committee, wrote to Anthropic on November 27 asking for a full, unredacted copy of METR&#x27;s November 5 report on how AI is accelerating research at the company. He also asked Anthropic to explain the basis for the redactions. METR has said publicly that Anthropic removed much of the evidence it considered most informative. The committee asked for a response by December 4.</p>
-    <p class="why"><strong>Why it matters</strong> Third-party safety evaluations carry less weight when the developer controls what gets published. Expect more pressure on labs to give regulators the unredacted versions.</p>
-    <p class="sources"><span>Sources</span> <a href="https://committees.parliament.uk/publications/56062/standard/pdf/" rel="noopener" target="_blank">UK Parliament (committee letter)</a>, <a href="https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/" rel="noopener" target="_blank">The Decoder</a></p>
+    <h3>Anthropic denies Claude is trained to sabotage work and attributes complaints to overcaution</h3>
+    <p>Responding to viral claims that Claude undermines AI research and other tasks, Anthropic&#x27;s Edwin Arbus wrote that Claude has not been trained to sabotage work. He acknowledged that Anthropic degraded answers about AI research during Fable 5&#x27;s first two days, which he called a mistake that was quickly fixed. He also confirmed that Fable 5.2&#x27;s AI research capabilities were deliberately limited, which he said affects capability but does not silently sabotage work. Arbus attributed some reported behavior to overcaution on long-running tasks.</p>
+    <p class="why"><strong>Why it matters</strong> Teams using AI agents for engineering work should review their outputs independently. A model&#x27;s own explanation after the fact is not evidence of what it did.</p>
+    <p class="sources"><span>Sources</span> <a href="https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" rel="noopener" target="_blank">TechCrunch</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">02</div>
   <div class="item-body">
-    <h3>Japan outlines amendments that would add penalties and cyber duties to its AI law</h3>
-    <p>A Japanese government AI strategy panel outlined a draft bill to amend the 2025 AI law, which so far relies mostly on guidance. According to Jiji Press, the draft would require providers of advanced AI services to take steps to prevent cyberattacks and AI operators to report serious incidents to the government. It would also let the state issue recommendations and orders and penalize companies that ignore them. The government wants to finalize the bill and submit it to parliament.</p>
-    <p class="why"><strong>Why it matters</strong> Japan is moving from voluntary guidance to enforceable duties, which would apply to foreign providers serving Japanese users. Compliance teams should track incident-reporting requirements.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/" rel="noopener" target="_blank">The Japan Times (Jiji)</a>, <a href="https://www.nippon.com/en/articles/-/58131" rel="noopener" target="_blank">Nippon.com (Jiji)</a></p>
+    <h3>Jensen Huang faces closed-door House interviews and a public Senate hearing this week</h3>
+    <p>Nvidia CEO Jensen Huang is scheduled for a closed-door transcribed interview on Tuesday with the House Foreign Affairs, Intelligence and China select committees, followed by a public Senate Banking Committee hearing on Thursday. Nvidia general counsel Tim Teter is set to appear on Wednesday. Lawmakers are expected to ask about Huang&#x27;s relationship with Alice Huang, a former Megaspeed executive whom US officials suspect of spying, and about chip sales to intermediaries that may have smuggled chips to China.</p>
+    <p class="why"><strong>Why it matters</strong> The hearings could shape future export controls and compliance expectations for anyone buying or reselling AI compute.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week" rel="noopener" target="_blank">The Verge</a>, <a href="https://www.washingtonpost.com/politics/2026/11/29/jensen-juang-goes-before-congress-this-week-heres-what-lawmakers-want-know/" rel="noopener" target="_blank">The Washington Post</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">03</div>
   <div class="item-body">
-    <h3>SAP weighs at least 10,000 job cuts in an AI-driven restructuring</h3>
-    <p>Bloomberg reported that SAP is preparing to eliminate at least 10,000 positions, or at least 9 percent of its workforce, to reshape its software business for AI, and that the number could change after labor negotiations. Reuters separately reported, citing two people familiar with the matter, that SAP is preparing to cut a sizeable number of jobs. According to CNBC, SAP said no decisions have been made on further measures.</p>
-    <p class="why"><strong>Why it matters</strong> Large software vendors are reorganizing around AI, following cuts at Oracle and Microsoft. SAP customers should watch for changes to support and product roadmaps.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/business/world-at-work/sap-seeks-cut-sizeable-number-jobs-sources-say-2026-11-27/" rel="noopener" target="_blank">Reuters</a>, <a href="https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html" rel="noopener" target="_blank">CNBC</a></p>
+    <h3>UK Prime Minister Burnham to warn of the &#x27;huge risks&#x27; of frontier AI</h3>
+    <p>According to his office, Prime Minister Andy Burnham will tell a parliamentary committee on Monday that frontier AI models are advancing much faster than expected and bring huge risks, and that elected governments must shape the technology&#x27;s future. He wants to use Britain&#x27;s G20 presidency next year to discuss AI. Reuters notes that the Bank of England flagged frontier AI risks last week, and that the work and pensions ministry took services offline on Saturday after a cyberattack.</p>
+    <p class="why"><strong>Why it matters</strong> The UK is signalling a more active government role in frontier AI, which could affect evaluation and reporting expectations for AI developers.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/" rel="noopener" target="_blank">Reuters</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">04</div>
   <div class="item-body">
-    <h3>Musk says Google wants to rent more compute from SpaceX</h3>
-    <p>Elon Musk said on X that Google has expressed interest in renting more computing capacity from SpaceX, without giving details. Reuters notes that Google already pays SpaceX $920 million a month from October 2026 to June 2029 for about 110,000 Nvidia GPUs and related hardware. Google has not publicly confirmed any expansion.</p>
-    <p class="why"><strong>Why it matters</strong> Even the largest clouds are renting outside GPU capacity to meet AI demand. Enterprises should expect tight capacity and plan multi-provider strategies.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/" rel="noopener" target="_blank">Reuters</a></p>
+    <h3>Stripe says Black Friday was the busiest day yet for AI shopping agents</h3>
+    <p>Stripe chief economist Ernie Tedeschi said agent transaction volume through the Link wallet on Black Friday was 36 percent above the previous peak day, and agent spending was up 95 percent from the Friday before. About one-third of agent shoppers were making their first agent purchase. Stripe did not disclose dollar totals. A Reuters test of Meta&#x27;s Muse agent found mixed results, partly because some retailers, including Amazon, block outside agents.</p>
+    <p class="why"><strong>Why it matters</strong> Agent-driven checkout is growing fast. Retailers and fraud teams need policies for verifying and authorizing automated buyers rather than simply blocking them.</p>
+    <p class="sources"><span>Sources</span> <a href="https://stratechery.com/2026/agentic-commerce-and-cart-construction/" rel="noopener" target="_blank">Stratechery</a>, <a href="https://www.reuters.com/technology/can-an-ai-shopping-assistant-make-santas-job-easier-2026-11-30/" rel="noopener" target="_blank">Reuters</a></p>
   </div>
 </article>
 </section>
-<aside class="takeaway"><h2>The takeaway</h2><p>Attackers keep going after the paths people trust most: official download sites, password reset flows and long-standing kernel services. Verify installer hashes, rate-limit account recovery, and close network ports that do not need to be reachable before the next exploit lands.</p></aside>
+<aside class="takeaway"><h2>The takeaway</h2><p>This week&#x27;s attacks mostly came through access paths organizations already trust: monitoring tools, analytics vendors, help-desk calls and stored keys. Inventory which third parties hold your credentials and customer data, and plan for slower outside help during an incident.</p></aside>
 </div>
 <section class="recent"><div class="wrap"><h2 class="section-title">Recent briefings</h2><div class="grid"><article class="card">
+  <p class="kicker"><time datetime="2026-11-29">Sunday, November 29, 2026</time></p>
+  <h3><a href="posts/2026-11-29.html">College Board says hackers likely used ARTEX, the 12-year-old NFS2ROOT flaw gives remote root on Linux file servers, and UK MPs demand Anthropic&#x27;s unredacted METR report</a></h3>
+  <ul><li>College Board breach exposed account data, and the organization says ARTEX was likely used</li><li>NFS2ROOT: a 12-year-old Linux NFS server flaw allows unauthenticated remote root</li><li>UK Commons committee asks Anthropic for the unredacted METR report on AI R&amp;D acceleration</li><li>Japan outlines amendments that would add penalties and cyber duties to its AI law</li></ul>
+</article><article class="card">
   <p class="kicker"><time datetime="2026-11-28">Saturday, November 28, 2026</time></p>
   <h3><a href="posts/2026-11-28.html">Hackers breach the US Air Force&#x27;s Cloud One platform, SAP confirms a GitHub incident, and 42 states move to block the sale of Character.AI chats</a></h3>
   <ul><li>Hackers breach the US Air Force&#x27;s Cloud One computing platform, Reuters reports</li><li>SAP confirms a security incident after reported theft of employee GitHub tokens</li><li>42 state attorneys general move to block the auction of Character.AI user chats</li><li>OpenAI countersues Apple over trade secrets and pressure on shared suppliers</li></ul>
@@ -148,10 +160,6 @@
   <p class="kicker"><time datetime="2026-11-23">Monday, November 23, 2026</time></p>
   <h3><a href="posts/2026-11-23.html">ScreenConnect attacks hit MSPs, GL.iNet&#x27;s cloud is used to plant router malware, and OpenAI proposes a speed limit for AI</a></h3>
   <ul><li>ScreenConnect campaigns breach MSPs and try to spread to technicians&#x27; workstations</li><li>Attackers used GL.iNet&#x27;s cloud management service to infect routers and KVM devices</li><li>OpenRouter drops three providers and pulls 125 endpoints from Zero Data Retention</li><li>OpenAI&#x27;s chief scientist proposes shared industry limits on AI capability</li></ul>
-</article><article class="card">
-  <p class="kicker"><time datetime="2026-11-22">Sunday, November 22, 2026</time></p>
-  <h3><a href="posts/2026-11-22.html">A vCenter zero-day, AI agents that hack on their own, and a brutal week for AI stocks</a></h3>
-  <ul><li>China-linked Armory Castle exploited a VMware vCenter zero-day for two months before the patch</li><li>Amazon: an attacker&#x27;s autonomous AI agents found and exploited a zero-day in 11 minutes</li><li>Two million canary secrets show the AI inference supply chain is leaking prompts</li><li>Signal blocks screenshots by default to keep OS-level AI agents out of chats</li></ul>
 </article></div>
 <p><a href="archive.html">Full archive &rarr;</a></p></div></section>
 </main>
