@@ -16,7 +16,7 @@
         },
         {
           "headline": "UK Prime Minister says the attack on the Department for Work and Pensions was AI-enabled",
-          "body": "Prime Minister Andy Burnham told the House of Commons Liaison Committee that the speed and nature of the activity in last week's attack on the Department for Work and Pensions indicated it was enabled by AI tools. Online pensions and benefits services have been offline since Thursday as a precaution. Burnham said there is no evidence personal data was taken and payments are continuing. The Record notes that he did not describe what the attack involved, and that other government statements stopped short of confirming AI involvement.",
+          "body": "Prime Minister Andy Burnham told the House of Commons Liaison Committee that the speed and nature of the activity in last week's attack on the Department for Work and Pensions indicated it was enabled by AI tools. Online pensions and benefits services have been offline since Thursday as a precaution. Burnham said there is no evidence personal data was taken and payments are continuing. Downing Street was more cautious, saying the attack was suggested to be AI-enabled.",
           "why": "A government has now publicly attributed a major outage to AI-assisted attackers. Expect more scrutiny of public-sector resilience and of how quickly agencies can isolate systems.",
           "sources": [
             {"name": "The Record", "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"},
@@ -33,8 +33,8 @@
         },
         {
           "headline": "CISA adds exploited Rejetto HFS and TYPO3 flaws to its KEV catalog",
-          "body": "CISA added CVE-2026-61500 in Rejetto HTTP File Server and CVE-2026-125160 in TYPO3 CMS to the Known Exploited Vulnerabilities catalog. The Rejetto flaw uses a weak random number generator, which lets an unauthenticated attacker recover the session-cookie signing key, forge an administrator session and run code. The TYPO3 flaw leaks upload storage paths in error messages, which can enable cross-site scripting in some configurations. Federal agencies must fix the Rejetto flaw by December 3 and the TYPO3 flaw by December 14.",
-          "why": "The Rejetto deadline is unusually short and requires forensic triage under BOD 26-04. Treat any internet-facing HFS server as possibly compromised, not just unpatched.",
+          "body": "CISA added CVE-2026-61500 in Rejetto HTTP File Server and CVE-2026-125160 in TYPO3 CMS to the Known Exploited Vulnerabilities catalog. The Rejetto flaw uses a weak random number generator, which lets an unauthenticated attacker recover the session-cookie signing key, forge an administrator session and run code. The TYPO3 flaw leaks upload paths, which can lead to cross-site scripting. Federal agencies must fix the Rejetto flaw by December 3 and the TYPO3 flaw by December 14.",
+          "why": "The three-day Rejetto deadline signals active exploitation. Treat any internet-facing HFS server as possibly compromised, not just unpatched.",
           "sources": [
             {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"},
             {"name": "CISA KEV Catalog", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"}
