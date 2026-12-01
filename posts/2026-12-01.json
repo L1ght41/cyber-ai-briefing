@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-01",
+  "title": "CISA warns that agentic AI attack frameworks are hitting US networks, the UK says the DWP attack was AI-enabled, and Anthropic delays its next model and finds theoretical cracks in post-quantum crypto",
+  "summary": "CISA published guidance on defending against LLM-driven offensive frameworks it has seen in federal, state and critical infrastructure incidents, and the UK and Canada both disclosed AI-enabled intrusions. CISA also added exploited Rejetto HFS and TYPO3 flaws to its KEV catalog, and researchers detailed an automated React2Shell credential-theft campaign. In AI, Anthropic delayed pretraining of its next model and proposed laws to pace the frontier, OpenAI followed with its own call for limits, Anthropic published theoretical weaknesses in ML-KEM and ML-DSA, and Google separated its AI-training opt-out from search history.",
+  "sections": [
+    {
+      "key": "cyber",
+      "items": [
+        {
+          "headline": "CISA warns attackers are using agentic offensive AI frameworks in US intrusions",
+          "body": "CISA says threat actors are using LLM-driven agentic offensive frameworks, including ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI, to make intrusions faster and larger than traditional campaigns. The agency says that as of November 2026 it has responded to numerous such incidents at federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure organizations. Its guidance asks organizations to reduce internet exposure, improve detection and rehearse incident response plans.",
+          "why": "CISA says these tools speed up familiar techniques rather than invent new ones, so the gap between disclosure and exploitation keeps shrinking. Prioritize removing exposed services and patching known exploited bugs.",
+          "sources": [
+            {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"}
+          ]
+        },
+        {
+          "headline": "UK Prime Minister says the attack on the Department for Work and Pensions was AI-enabled",
+          "body": "Prime Minister Andy Burnham told the House of Commons Liaison Committee that the speed and nature of the activity in last week's attack on the Department for Work and Pensions indicated it was enabled by AI tools. Online pensions and benefits services have been offline since Thursday as a precaution. Burnham said there is no evidence personal data was taken and payments are continuing. The Record notes that he did not describe what the attack involved, and that other government statements stopped short of confirming AI involvement.",
+          "why": "A government has now publicly attributed a major outage to AI-assisted attackers. Expect more scrutiny of public-sector resilience and of how quickly agencies can isolate systems.",
+          "sources": [
+            {"name": "The Record", "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"},
+            {"name": "BBC News", "url": "https://www.bbc.com/news/articles/cm0evxd9x850o"}
+          ]
+        },
+        {
+          "headline": "Canada detects AI-enabled intrusion activity on federal networks",
+          "body": "Canada's Office of the Chief Information Officer said it detected unauthorized activity on government networks in recent weeks by attackers who appear to be using AI-enabled tools. Some public web pages may go offline temporarily while patches are applied, and affected people and organizations will be notified. The Canadian Centre for Cyber Security said AI helps attackers find and use well-known vulnerabilities more quickly, giving organizations less time to respond.",
+          "why": "Several governments now report the same pattern of known flaws exploited at machine speed. Patch windows need to be measured in days.",
+          "sources": [
+            {"name": "Reuters", "url": "https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/"}
+          ]
+        },
+        {
+          "headline": "CISA adds exploited Rejetto HFS and TYPO3 flaws to its KEV catalog",
+          "body": "CISA added CVE-2026-61500 in Rejetto HTTP File Server and CVE-2026-125160 in TYPO3 CMS to the Known Exploited Vulnerabilities catalog. The Rejetto flaw uses a weak random number generator, which lets an unauthenticated attacker recover the session-cookie signing key, forge an administrator session and run code. The TYPO3 flaw leaks upload storage paths in error messages, which can enable cross-site scripting in some configurations. Federal agencies must fix the Rejetto flaw by December 3 and the TYPO3 flaw by December 14.",
+          "why": "The Rejetto deadline is unusually short and requires forensic triage under BOD 26-04. Treat any internet-facing HFS server as possibly compromised, not just unpatched.",
+          "sources": [
+            {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"},
+            {"name": "CISA KEV Catalog", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"}
+          ]
+        },
+        {
+          "headline": "AI-automated React2Keys campaign stole more than 50,000 credentials from 400 organizations",
+          "body": "CloudSEK says a campaign it calls React2Keys exploited the React2Shell flaw (CVE-2025-55182) in unpatched Node.js and Next.js servers between November 9 and 19. The attackers stole more than 50,000 credentials from at least 19,000 hosts at 400 organizations. They found targets by polling Certificate Transparency logs every three minutes, then harvested cloud keys, AI service tokens, GitHub tokens and database credentials. AI services were used to validate stolen keys and rank them by value, and attackers planted SSH keys for persistence.",
+          "why": "Patching React2Shell does not undo the theft. Rotate any secrets on exposed hosts, audit AI-platform usage for unexpected billing, and look for unauthorized SSH keys.",
+          "sources": [
+            {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "items": [
+        {
+          "headline": "Anthropic delays pretraining of its next model and proposes laws to pace frontier AI",
+          "body": "In a new essay, CEO Dario Amodei said Anthropic has delayed pretraining of its next model by at least six weeks, from November to January, to improve security around its model weights and alignment. He said the delay was not prompted by a specific incident. He also said more than 100 technical staff are moving to alignment, security and safeguards work. Amodei proposed legislation requiring risk assessments, mandatory government or third-party testing, embedded evaluators, and a 60 to 90 day waiting period before a much more capable model can be used to improve future models.",
+          "why": "This is a frontier lab asking regulators for powers to block training and deployment. Watch whether Congress picks up any of the proposals.",
+          "sources": [
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"},
+            {"name": "AP", "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81"}
+          ]
+        },
+        {
+          "headline": "Anthropic says unreleased Claude models found theoretical weaknesses in ML-KEM and ML-DSA",
+          "body": "In four papers, Anthropic described research showing that unreleased Claude models could solve some of the math problems underlying the ML-KEM and ML-DSA post-quantum standards. The company says the findings have no practical consequences for today's systems. According to CNBC, citing Bloomberg, Anthropic shared its results with outside cryptographers and the US government before publishing. AAP reports that the newly formed Cryptography Incident Review Group reviewed the findings and agreed with that assessment.",
+          "why": "Post-quantum migration should continue, but plan for crypto-agility so you can switch algorithms if lattice attacks keep improving.",
+          "sources": [
+            {"name": "Politico", "url": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734"},
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"},
+            {"name": "The Canberra Times (AAP)", "url": "https://www.canberratimes.com.au/story/9400981/anthropic-delays-new-ai-model-by-at-least-six-weeks/"}
+          ]
+        },
+        {
+          "headline": "OpenAI's Altman and Brockman call for limits on superintelligence without proposing enforcement",
+          "body": "Hours after Amodei's essay, Sam Altman and Greg Brockman published a post proposing evolving limits on how capable superintelligence becomes relative to people, with companies required to show sufficient safeguards at each capability threshold. They suggested perplexity as a possible basis for threshold standards. TechCrunch notes that the post proposes no enforcement mechanism or role for government. OpenAI also cited its September pause in training its most capable models, which followed a series of safety incidents.",
+          "why": "The two biggest labs now agree on capability thresholds but disagree on who enforces them. That gap will shape the coming legislative debate.",
+          "sources": [
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"}
+          ]
+        },
+        {
+          "headline": "Google lets users opt out of AI training without turning off search history",
+          "body": "Google is reversing a policy that let it train AI models on activity from Search, Maps, Shopping, Translate and other services unless users turned off search history entirely. A new setting lets users keep Search Services History on while opting out of having future activity used to train generative AI models. Google says the setting will roll out globally over the coming months.",
+          "why": "Privacy and compliance teams should update guidance for staff who use Google accounts and check that the new control is enabled where policy requires it.",
+          "sources": [
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"},
+            {"name": "Gizmodo", "url": "https://gizmodo.com/google-will-stop-holding-your-search-history-hostage-to-ai-training-2000846953"}
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": "Governments are now naming AI-assisted attackers in their incident reports, and CISA's advice comes down to reducing exposure, patching fast and practicing response. On the defensive side, the post-quantum findings argue for designing systems that can swap cryptographic algorithms quickly."
+}
