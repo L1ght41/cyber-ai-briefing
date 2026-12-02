@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-02",
+  "title": "Canada confirms data theft in an AI-enabled attack on its export permit system, Jensen Huang faces nearly 12 hours of questions in Congress, and Amazon releases its open-weight Ergo model",
+  "summary": "Canada says about 125,000 documents were affected when attackers using AI-enabled tools breached its export permit system. A cyberattack pushed Cook County's courts onto paper filings, and Alabama's state pension system went offline after an attempted attack. Docker and HPE patched credential flaws. In AI, lawmakers questioned Nvidia's Jensen Huang behind closed doors, Amazon released the open-weight Ergo model, OpenAI brought its cyber models to Amazon Bedrock, Newsom announced plans for an AI safety executive order, and Apple widened its trade secrets case against OpenAI.",
+  "sections": [
+    {
+      "key": "cyber",
+      "items": [
+        {
+          "headline": "Canada says data was stolen in an AI-enabled breach of its export permit system",
+          "body": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach of Global Affairs Canada's online export permit system, and that the roughly 4,600 affected people and organizations have been notified. BleepingComputer reports that the system, New Export Controls Online (NEXCOL), was breached by attackers using AI-powered tools, discovered on November 25, and restored on November 28. Defense Minister David McGuinty said several websites, including a military recruitment site, were temporarily shut down. Prime Minister Mark Carney warned that AI advances pose a growing national security threat.",
+          "why": "This turns Canada's earlier warning into confirmed data loss. Portals that hold documents submitted by applicants are high-value targets and need the same patching urgency as core systems.",
+          "sources": [
+            {"name": "AP", "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c"},
+            {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"}
+          ]
+        },
+        {
+          "headline": "Cyberattacks take down Cook County court systems and Alabama's pension portal",
+          "body": "Cook County, Illinois, said a Thanksgiving cyberattack disrupted its Circuit Court case lookup portal and the Odyssey filing platform, forcing courts to accept paper filings. County officials said there was no indication as of Monday that personal information was stolen. Separately, the Retirement Systems of Alabama took its system offline after identifying an attempted cyberattack. It warned its nearly 400,000 members not to respond to emails asking them to reset passwords or click links.",
+          "why": "Holiday weekends remain a favored time for attacks on the public sector. Phishing that follows an outage, like the scam emails Alabama warned about, should be expected after any public disclosure.",
+          "sources": [
+            {"name": "The Record", "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site"}
+          ]
+        },
+        {
+          "headline": "Docker Sandboxes flaw could leak AI API keys to malicious agent kit updates",
+          "body": "Endor Labs found that Docker Sandboxes, a tool for running AI coding agents in isolation, checked only whether a developer had approved an AI service, not the destination the key was sent to. An updated third-party kit could redirect requests to an attacker's server and receive the real API key without a prompt. The policy log showed only an allowed connection. The flaw, CVE-2026-136998, was introduced in version 0.43.0, affects 13 built-in services including Anthropic, OpenAI and GitHub, and is fixed in version 0.55.0.",
+          "why": "Agent sandboxes are only as strong as their credential-binding rules. Upgrade, review approvals for third-party kits, and rotate keys if a kit changed its destinations.",
+          "sources": [
+            {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"}
+          ]
+        },
+        {
+          "headline": "HPE patches maximum-severity hardcoded credential flaws in Networking Central On-Premises",
+          "body": "HPE released updates for 21 vulnerabilities in its Networking Central On-Premises (COP) management platform. They include CVE-2026-137285, which lets an unauthenticated attacker log in over SSH with hardcoded credentials and take full administrative control, and CVE-2026-137286, which exposes sensitive information. Affected versions are 2.5.8.0 through 2.5.8.12. HPE says it is not aware of public exploit code, but it urges customers to patch and to restrict management interfaces to a dedicated segment or firewall them.",
+          "why": "Hardcoded SSH credentials on a network management appliance are a direct path to the network. Given how fast known flaws are now being weaponized, don't wait for exploitation reports.",
+          "sources": [
+            {"name": "HPE Networking advisory", "url": "https://csaf.arubanetworking.hpe.com/2026/hpe_networking_-_hpesbnw05189.txt"},
+            {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "items": [
+        {
+          "headline": "Lawmakers question Jensen Huang for nearly 12 hours over chips in China",
+          "body": "Nvidia CEO Jensen Huang answered questions under oath behind closed doors from leaders of the House Foreign Affairs Committee and the House Select Committee on the CCP. He said he did not believe his relationship with Chinese executive Alice Huang compromised national security, and that Nvidia complies with export laws. Ranking member Gregory Meeks said Huang acknowledged that some American AI chips had been diverted to China. Chair Brian Mast described a pattern of \"willful blindness.\" Nvidia's top lawyer testifies Wednesday, and Huang appears at a public Senate Banking hearing Thursday.",
+          "why": "Export-control enforcement on AI chips is heading for a prolonged inquiry. That could change licensing and compliance requirements across the AI hardware supply chain.",
+          "sources": [
+            {"name": "NPR", "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"}
+          ]
+        },
+        {
+          "headline": "Amazon releases Ergo, an open-weight model for coding and agent work",
+          "body": "At re:Invent, Amazon introduced Ergo, an open-weight agentic reasoning model aimed at software development and enterprise agents. Amazon says Ergo ranks first among US open-weight models on the seven coding benchmarks it reports and runs at more than 400 output tokens per second on Bedrock, on Trainium3. WIRED reports that Amazon's benchmarks put Ergo first or second among open-weight models, behind or alongside Moonshot AI's Kimi. CNBC notes that the weights can be downloaded from Hugging Face under a free license for commercial use.",
+          "why": "A US-built open-weight option matters for teams that need to self-host and are under pressure to drop Chinese models. Benchmark claims are vendor-reported, so run your own evaluation.",
+          "sources": [
+            {"name": "Amazon", "url": "https://www.aboutamazon.com/amazon-ergo"},
+            {"name": "WIRED", "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"},
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"}
+          ]
+        },
+        {
+          "headline": "OpenAI brings its Daybreak cyber models to Amazon Bedrock",
+          "body": "OpenAI says eligible AWS customers can now use GPT-6 Cyber through Daybreak Red, and GPT-6 Sol and GPT-6 Luna through Daybreak Blue, to find exploitable flaws and test defenses. GPT-6.2 Cyber is coming to Bedrock soon. OpenAI is offering up to $25 million in AWS credits to eligible customers in essential services industries, at $50,000 each, expiring March 31, 2027. It will also connect AWS Continuum vulnerability findings to Codex through Daybreak to prioritize and test fixes.",
+          "why": "Offensive-grade AI testing is becoming a standard cloud service. Defenders who use it can shrink the same exposure window attackers are exploiting.",
+          "sources": [
+            {"name": "OpenAI", "url": "https://openai.com/index/openai-aws-reinvent-2026/"}
+          ]
+        },
+        {
+          "headline": "Newsom plans an executive order to prepare California agencies for new AI safety laws",
+          "body": "Governor Gavin Newsom said he will issue an executive order next week so state agencies can fast-track administrative work and be ready to implement AI safety bills he expects could pass within months. CalMatters reports that the bills draw on an 85-page report his administration released last month, including a proposed AI development pacing bill from Sen. Josh Becker. Governor-elect Xavier Becerra has said he wants independent verification, incident reporting and shutdown authority written into law.",
+          "why": "California may move on frontier AI pacing rules before Congress does. Developers operating in the state should track the bills as they are introduced.",
+          "sources": [
+            {"name": "CalMatters", "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass/"}
+          ]
+        },
+        {
+          "headline": "Apple says OpenAI took at least 481 trade secrets through hires",
+          "body": "Apple is seeking to amend its July lawsuit against OpenAI, alleging that at least 481 trade secrets about hardware and design were taken through job candidates and former Apple employees. Bloomberg reports that many of the allegations target Tang Tan, a former Apple executive who is now OpenAI's chief hardware officer. Engadget notes that the amended complaint follows Bloomberg's report.",
+          "why": "Insider-risk and offboarding controls are now at the center of an AI hardware dispute. Organizations losing staff to AI labs should review data-exfiltration monitoring.",
+          "sources": [
+            {"name": "Bloomberg", "url": "https://bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg"},
+            {"name": "Engadget", "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/"}
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": "Confirmed losses from AI-enabled intrusions are piling up, and the targets are often secondary portals and management interfaces rather than core systems. Patch exposed appliances, tighten how agent tools handle credentials, and plan for the scam emails that follow every public outage."
+}
