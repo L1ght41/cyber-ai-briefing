@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DoorDash discloses an AI-powered breach, Jensen Huang admits Nvidia chips were smuggled into China, and big tech urges an urgent move to post-quantum encryption | Signal &amp; Shield</title>
+<meta name="description" content="DoorDash says attackers using automated AI tools exploited a vulnerability and stole user contact data. A 21-year-old Linux netfilter flaw can let crafted IPv6 packets bypass firewall rules, and CISA added an exploited Acronis Backup plugin flaw to its KEV catalog. In AI, Jensen Huang acknowledged chip smuggling at a public Senate hearing, eight tech companies urged rapid post-quantum migration, Sen. Adam Schiff introduced the MONITOR Act, and DeepSeek set conditions for withholding open weights.">
+<link rel="canonical" href="https://l1ght41.github.io/cyber-ai-briefing/posts/2026-12-04.html">
+<meta property="og:title" content="DoorDash discloses an AI-powered breach, Jensen Huang admits Nvidia chips were smuggled into China, and big tech urges an urgent move to post-quantum encryption | Signal &amp; Shield">
+<meta property="og:description" content="DoorDash says attackers using automated AI tools exploited a vulnerability and stole user contact data. A 21-year-old Linux netfilter flaw can let crafted IPv6 packets bypass firewall rules, and CISA added an exploited Acronis Backup plugin flaw to its KEV catalog. In AI, Jensen Huang acknowledged chip smuggling at a public Senate hearing, eight tech companies urged rapid post-quantum migration, Sen. Adam Schiff introduced the MONITOR Act, and DeepSeek set conditions for withholding open weights.">
+<meta property="og:type" content="article">
+<link rel="alternate" type="application/rss+xml" title="Signal & Shield" href="../feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316181d'/%3E%3Cpath d='M16 6l8 3v6c0 5-3.4 8.8-8 11-4.6-2.2-8-6-8-11V9z' fill='none' stroke='%23e8590c' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="brand" href="../index.html" aria-label="Signal & Shield home">
+      <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M16 4l10 3.6v7.2c0 6-4.2 10.6-10 13.2C10.2 25.4 6 20.8 6 14.8V7.6z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M11 16h3l2-4 2 8 2-4h1" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Signal & Shield</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="../index.html">Briefings</a>
+      <a href="../archive.html">Archive</a>
+      <a href="../about.html">About</a>
+      <a class="nav-cta" href="https://simon-boadi-cybersecurity.pplx.app">Portfolio</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+<p class="kicker">Daily briefing &middot; <time datetime="2026-12-04">Friday, December 4, 2026</time></p>
+<h1 class="post-title">DoorDash discloses an AI-powered breach, Jensen Huang admits Nvidia chips were smuggled into China, and big tech urges an urgent move to post-quantum encryption</h1>
+<p class="lede">DoorDash says attackers using automated AI tools exploited a vulnerability and stole user contact data. A 21-year-old Linux netfilter flaw can let crafted IPv6 packets bypass firewall rules, and CISA added an exploited Acronis Backup plugin flaw to its KEV catalog. In AI, Jensen Huang acknowledged chip smuggling at a public Senate hearing, eight tech companies urged rapid post-quantum migration, Sen. Adam Schiff introduced the MONITOR Act, and DeepSeek set conditions for withholding open weights.</p>
+<section class="desk desk-cyber" aria-labelledby="h-cyber">
+  <h2 id="h-cyber"><span class="tag tag-cyber">Cybersecurity</span><span class="count">5 stories</span></h2>
+  <article class="item">
+  <div class="item-num">01</div>
+  <div class="item-body">
+    <h3>DoorDash says attackers used automated AI tools to breach its systems and steal user data</h3>
+    <p>DoorDash is notifying users after attackers probed its systems for vulnerabilities between October 22 and November 25, then used automated AI tools to exploit one. Exposed data is mostly names, email addresses, phone numbers, delivery addresses and drop-off locations. For some drivers it also includes delivery counts and referral bonus amounts. DoorDash says passwords, full bank details, payment cards and driver&#x27;s license data were not accessed, and it has not said how many users were affected.</p>
+    <p class="why"><strong>Why it matters</strong> This is another large consumer platform naming AI-assisted exploitation as the cause of a breach. Delivery addresses and phone numbers make convincing smishing lures, so expect follow-on scams.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/" rel="noopener" target="_blank">BleepingComputer</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">02</div>
+  <div class="item-body">
+    <h3>21-year-old Linux netfilter flaw lets crafted IPv6 fragments bypass firewall rules</h3>
+    <p>CVE-2026-139281 in the Linux kernel&#x27;s netfilter connection tracking causes an offset overflow when reassembling IPv6 fragments with long extension headers. As a result, conntrack can misclassify traffic, for example logging it as DNS on UDP 53 while delivering it to another port. The bug dates to kernel 2.6.15 (2006) and was reported by ANSSI&#x27;s Jérémy Jean. Red Hat rates it critical (CVSS 9.1) and Canonical rates it medium. Fixes are in kernels 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1.</p>
+    <p class="why"><strong>Why it matters</strong> Firewall rules that rely on connection tracking may not hold on IPv6. Where distribution patches lag, Red Hat recommends disabling IPv6 on systems that don&#x27;t need it.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/" rel="noopener" target="_blank">BleepingComputer</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">03</div>
+  <div class="item-body">
+    <h3>CISA adds exploited Acronis Backup plugin flaw for cPanel, WHM and Plesk to its KEV catalog</h3>
+    <p>CISA added CVE-2026-87887, an incorrect authorization flaw in the Acronis Backup plugin for cPanel and WHM and the extension for Plesk, to its Known Exploited Vulnerabilities catalog. The flaw lets unprivileged remote attackers access sensitive information. Acronis says it has detected limited, targeted exploitation against cPanel and WHM deployments. Affected versions include the cPanel/WHM plugin before build 1.9.3.1031 and version 1.9.4, and the Plesk extension before 1.8.12.659.</p>
+    <p class="why"><strong>Why it matters</strong> Backup integrations in hosting control panels can expose data from many tenants at once. Hosting providers should apply hotfixes now and review backup access logs.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887" rel="noopener" target="_blank">CISA KEV Catalog</a>, <a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/" rel="noopener" target="_blank">BleepingComputer</a>, <a href="https://www.tenable.com/cve/CVE-2026-87887" rel="noopener" target="_blank">Tenable</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">04</div>
+  <div class="item-body">
+    <h3>ReLeak zero-click prompt injection attacks could pull confidential email data from Microsoft 365 Copilot</h3>
+    <p>Cato AI Labs demonstrated three zero-click attack chains, called ReLeak, in which an unread malicious email is retrieved by Copilot while it handles a normal user request. The attacks exfiltrated data through a Bing-relayed image URL, a link saved to OneDrive or SharePoint that background processing fetched, and code interpreter requests that reached an attacker server despite documented sandbox restrictions. Microsoft patched all three by November 15, and Cato says it knows of no exploitation in the wild.</p>
+    <p class="why"><strong>Why it matters</strong> Any content an AI assistant can retrieve is part of its attack surface. Review Copilot&#x27;s data permissions and egress controls, not just your email filtering.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/" rel="noopener" target="_blank">BleepingComputer</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">05</div>
+  <div class="item-body">
+    <h3>Public GitHub commit history exposes two years of a Chinese espionage group&#x27;s tasking</h3>
+    <p>Apiiro decoded more than 80,000 commands that the group tracked by Sophos as Bronze Sandcastle sent to its GitDoor implant through public GitHub repositories. The commands were deleted hours later but remained in commit history. Apiiro identified 104 repositories run by regional teams and activity against organizations in 23 countries. Targets included all three of Taiwan&#x27;s main political parties, the Philippine Coast Guard and a US web developer. Apiiro notes that a command is not proof the action succeeded.</p>
+    <p class="why"><strong>Why it matters</strong> Abuse of trusted SaaS for command and control blends in with normal traffic. Monitor for unusual GitHub, SharePoint and messaging API traffic from servers and endpoints.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/" rel="noopener" target="_blank">SecurityWeek</a></p>
+  </div>
+</article>
+</section>
+<section class="desk desk-ai" aria-labelledby="h-ai">
+  <h2 id="h-ai"><span class="tag tag-ai">AI & Tech</span><span class="count">4 stories</span></h2>
+  <article class="item">
+  <div class="item-num">01</div>
+  <div class="item-body">
+    <h3>Jensen Huang admits Nvidia chips were smuggled into China at a bruising Senate hearing</h3>
+    <p>At a Senate Banking Committee hearing of roughly three hours, Nvidia CEO Jensen Huang said, &quot;Regretfully, I do believe that computers are being smuggled with our chips in it,&quot; reversing the company&#x27;s long-standing denials. He said he learned of a US investigation into Megaspeed in 2024, and that Nvidia placed it on a no-sell list in June 2025. Senators from both parties questioned his judgment. NPR reports that senators called for subpoenas of Nvidia&#x27;s board and Commerce Secretary Howard Lutnick.</p>
+    <p class="why"><strong>Why it matters</strong> An admission of diversion from the leading AI chip vendor strengthens the case for chip-location tracking and tighter export controls in pending legislation.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony" rel="noopener" target="_blank">NPR</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">02</div>
+  <div class="item-body">
+    <h3>Amazon, Apple, Google, Microsoft, OpenAI, Anthropic and others urge rapid post-quantum migration</h3>
+    <p>In a rare joint statement, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle cited this week&#x27;s US agency advisory and urged organizations to accelerate their move to post-quantum cryptography as soon as possible. Cloudflare CEO Matthew Prince wrote that the companies were briefed on something urgent and told users to assume anything using RSA or elliptic curve cryptography is at risk. Fortune notes that the government statement said recent AI advances pose no immediate and widespread threat.</p>
+    <p class="why"><strong>Why it matters</strong> The vendors that run most of the internet&#x27;s TLS and signing infrastructure are now aligned. Start prioritizing RSA and ECC dependencies in certificates, VPNs and code signing.</p>
+    <p class="sources"><span>Sources</span> <a href="https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement" rel="noopener" target="_blank">Fortune</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">03</div>
+  <div class="item-body">
+    <h3>Sen. Schiff introduces the MONITOR Act to put government-assigned monitors inside frontier AI labs</h3>
+    <p>Sen. Adam Schiff&#x27;s MONITOR Act would create an AI Assurance Office at Commerce, with NIST&#x27;s CAISSI as its technical evaluation body. It would require frontier developers to file safety plans with pause thresholds and would place licensed independent monitors inside labs with continuous access. Independent pre-deployment testing for risks such as cyberattacks and loss of control would be mandatory, and critical safety incidents would have to be reported within 24 to 72 hours. Penalties could reach $1 million per violation per day.</p>
+    <p class="why"><strong>Why it matters</strong> It is the most detailed federal proposal yet that matches the embedded-evaluator ideas labs themselves floated this week. Watch whether it gains bipartisan cosponsors in the new Congress.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/" rel="noopener" target="_blank">Office of Sen. Adam Schiff</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">04</div>
+  <div class="item-body">
+    <h3>DeepSeek sets conditions for withholding its most capable models from open release</h3>
+    <p>DeepSeek published a policy with three risk levels. For models that match or surpass leading systems in cyberattacks, chemical and biological threats, harmful manipulation or loss of control, public downloads may not proceed unless its red-line assessment documents a margin of safety. Reuters reports that DeepSeek will test models intended for download without the extra safety filters used in its online services.</p>
+    <p class="why"><strong>Why it matters</strong> If the leading Chinese open-weight lab gates its frontier releases, the supply of highly capable unrestricted models that attackers can run locally may narrow.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/" rel="noopener" target="_blank">Reuters</a>, <a href="https://bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues" rel="noopener" target="_blank">Bloomberg</a></p>
+  </div>
+</article>
+</section>
+<aside class="takeaway"><h2>The takeaway</h2><p>AI-assisted intrusions are now showing up in routine breach notices, and AI assistants themselves are a new path for data exfiltration. The joint push from government and industry on post-quantum cryptography makes crypto inventory a near-term task, not a roadmap item.</p></aside>
+<nav class="post-nav" aria-label="Briefing navigation"><a class="older" href="2026-12-03.html">Older: Thursday, December 3, 2026 &rarr;</a></nav>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>Signal & Shield &middot; A daily briefing on cybersecurity and AI, by Simon Boadi.</p>
+    <p><a href="https://simon-boadi-cybersecurity.pplx.app">Portfolio</a> &middot; <a href="../feed.xml">RSS</a> &middot; Summaries link to original reporting; read the sources for full detail.</p>
+  </div>
+</footer>
+</body>
+</html>

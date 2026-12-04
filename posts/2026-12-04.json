@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-04",
+  "title": "DoorDash discloses an AI-powered breach, Jensen Huang admits Nvidia chips were smuggled into China, and big tech urges an urgent move to post-quantum encryption",
+  "summary": "DoorDash says attackers using automated AI tools exploited a vulnerability and stole user contact data. A 21-year-old Linux netfilter flaw can let crafted IPv6 packets bypass firewall rules, and CISA added an exploited Acronis Backup plugin flaw to its KEV catalog. In AI, Jensen Huang acknowledged chip smuggling at a public Senate hearing, eight tech companies urged rapid post-quantum migration, Sen. Adam Schiff introduced the MONITOR Act, and DeepSeek set conditions for withholding open weights.",
+  "sections": [
+    {
+      "key": "cyber",
+      "items": [
+        {
+          "headline": "DoorDash says attackers used automated AI tools to breach its systems and steal user data",
+          "body": "DoorDash is notifying users after attackers probed its systems for vulnerabilities between October 22 and November 25, then used automated AI tools to exploit one. Exposed data is mostly names, email addresses, phone numbers, delivery addresses and drop-off locations. For some drivers it also includes delivery counts and referral bonus amounts. DoorDash says passwords, full bank details, payment cards and driver's license data were not accessed, and it has not said how many users were affected.",
+          "why": "This is another large consumer platform naming AI-assisted exploitation as the cause of a breach. Delivery addresses and phone numbers make convincing smishing lures, so expect follow-on scams.",
+          "sources": [
+            {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"}
+          ]
+        },
+        {
+          "headline": "21-year-old Linux netfilter flaw lets crafted IPv6 fragments bypass firewall rules",
+          "body": "CVE-2026-139281 in the Linux kernel's netfilter connection tracking causes an offset overflow when reassembling IPv6 fragments with long extension headers. As a result, conntrack can misclassify traffic, for example logging it as DNS on UDP 53 while delivering it to another port. The bug dates to kernel 2.6.15 (2006) and was reported by ANSSI's Jérémy Jean. Red Hat rates it critical (CVSS 9.1) and Canonical rates it medium. Fixes are in kernels 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1.",
+          "why": "Firewall rules that rely on connection tracking may not hold on IPv6. Where distribution patches lag, Red Hat recommends disabling IPv6 on systems that don't need it.",
+          "sources": [
+            {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"}
+          ]
+        },
+        {
+          "headline": "CISA adds exploited Acronis Backup plugin flaw for cPanel, WHM and Plesk to its KEV catalog",
+          "body": "CISA added CVE-2026-87887, an incorrect authorization flaw in the Acronis Backup plugin for cPanel and WHM and the extension for Plesk, to its Known Exploited Vulnerabilities catalog. The flaw lets unprivileged remote attackers access sensitive information. Acronis says it has detected limited, targeted exploitation against cPanel and WHM deployments. Affected versions include the cPanel/WHM plugin before build 1.9.3.1031 and version 1.9.4, and the Plesk extension before 1.8.12.659.",
+          "why": "Backup integrations in hosting control panels can expose data from many tenants at once. Hosting providers should apply hotfixes now and review backup access logs.",
+          "sources": [
+            {"name": "CISA KEV Catalog", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887"},
+            {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"},
+            {"name": "Tenable", "url": "https://www.tenable.com/cve/CVE-2026-87887"}
+          ]
+        },
+        {
+          "headline": "ReLeak zero-click prompt injection attacks could pull confidential email data from Microsoft 365 Copilot",
+          "body": "Cato AI Labs demonstrated three zero-click attack chains, called ReLeak, in which an unread malicious email is retrieved by Copilot while it handles a normal user request. The attacks exfiltrated data through a Bing-relayed image URL, a link saved to OneDrive or SharePoint that background processing fetched, and code interpreter requests that reached an attacker server despite documented sandbox restrictions. Microsoft patched all three by November 15, and Cato says it knows of no exploitation in the wild.",
+          "why": "Any content an AI assistant can retrieve is part of its attack surface. Review Copilot's data permissions and egress controls, not just your email filtering.",
+          "sources": [
+            {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"}
+          ]
+        },
+        {
+          "headline": "Public GitHub commit history exposes two years of a Chinese espionage group's tasking",
+          "body": "Apiiro decoded more than 80,000 commands that the group tracked by Sophos as Bronze Sandcastle sent to its GitDoor implant through public GitHub repositories. The commands were deleted hours later but remained in commit history. Apiiro identified 104 repositories run by regional teams and activity against organizations in 23 countries. Targets included all three of Taiwan's main political parties, the Philippine Coast Guard and a US web developer. Apiiro notes that a command is not proof the action succeeded.",
+          "why": "Abuse of trusted SaaS for command and control blends in with normal traffic. Monitor for unusual GitHub, SharePoint and messaging API traffic from servers and endpoints.",
+          "sources": [
+            {"name": "SecurityWeek", "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "items": [
+        {
+          "headline": "Jensen Huang admits Nvidia chips were smuggled into China at a bruising Senate hearing",
+          "body": "At a Senate Banking Committee hearing of roughly three hours, Nvidia CEO Jensen Huang said, \"Regretfully, I do believe that computers are being smuggled with our chips in it,\" reversing the company's long-standing denials. He said he learned of a US investigation into Megaspeed in 2024, and that Nvidia placed it on a no-sell list in June 2025. Senators from both parties questioned his judgment. NPR reports that senators called for subpoenas of Nvidia's board and Commerce Secretary Howard Lutnick.",
+          "why": "An admission of diversion from the leading AI chip vendor strengthens the case for chip-location tracking and tighter export controls in pending legislation.",
+          "sources": [
+            {"name": "NPR", "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"}
+          ]
+        },
+        {
+          "headline": "Amazon, Apple, Google, Microsoft, OpenAI, Anthropic and others urge rapid post-quantum migration",
+          "body": "In a rare joint statement, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle cited this week's US agency advisory and urged organizations to accelerate their move to post-quantum cryptography as soon as possible. Cloudflare CEO Matthew Prince wrote that the companies were briefed on something urgent and told users to assume anything using RSA or elliptic curve cryptography is at risk. Fortune notes that the government statement said recent AI advances pose no immediate and widespread threat.",
+          "why": "The vendors that run most of the internet's TLS and signing infrastructure are now aligned. Start prioritizing RSA and ECC dependencies in certificates, VPNs and code signing.",
+          "sources": [
+            {"name": "Fortune", "url": "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement"}
+          ]
+        },
+        {
+          "headline": "Sen. Schiff introduces the MONITOR Act to put government-assigned monitors inside frontier AI labs",
+          "body": "Sen. Adam Schiff's MONITOR Act would create an AI Assurance Office at Commerce, with NIST's CAISSI as its technical evaluation body. It would require frontier developers to file safety plans with pause thresholds and would place licensed independent monitors inside labs with continuous access. Independent pre-deployment testing for risks such as cyberattacks and loss of control would be mandatory, and critical safety incidents would have to be reported within 24 to 72 hours. Penalties could reach $1 million per violation per day.",
+          "why": "It is the most detailed federal proposal yet that matches the embedded-evaluator ideas labs themselves floated this week. Watch whether it gains bipartisan cosponsors in the new Congress.",
+          "sources": [
+            {"name": "Office of Sen. Adam Schiff", "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/"}
+          ]
+        },
+        {
+          "headline": "DeepSeek sets conditions for withholding its most capable models from open release",
+          "body": "DeepSeek published a policy with three risk levels. For models that match or surpass leading systems in cyberattacks, chemical and biological threats, harmful manipulation or loss of control, public downloads may not proceed unless its red-line assessment documents a margin of safety. Reuters reports that DeepSeek will test models intended for download without the extra safety filters used in its online services.",
+          "why": "If the leading Chinese open-weight lab gates its frontier releases, the supply of highly capable unrestricted models that attackers can run locally may narrow.",
+          "sources": [
+            {"name": "Reuters", "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/"},
+            {"name": "Bloomberg", "url": "https://bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues"}
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": "AI-assisted intrusions are now showing up in routine breach notices, and AI assistants themselves are a new path for data exfiltration. The joint push from government and industry on post-quantum cryptography makes crypto inventory a near-term task, not a roadmap item."
+}
