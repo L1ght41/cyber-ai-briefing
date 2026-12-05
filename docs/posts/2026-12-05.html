@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TeamCity auth bypass exploited a day after disclosure, the UK moves to ban public-sector ransom payments, and MI6&#x27;s chief calls for AI crisis hotlines with China | Signal &amp; Shield</title>
+<meta name="description" content="Attackers began going after a critical JetBrains TeamCity flaw within a day of its disclosure, and CISA flagged exploited PingIDM and Azure API Management bugs. The UK announced a targeted ransomware payment ban, while the INC group claimed large thefts from Nvidia and Accenture. On the AI side, MI6&#x27;s chief called for independent pre-release testing and crisis hotlines, a report that OpenAI&#x27;s revenue has stalled hit AI stocks, and Nvidia delayed its quarterly filing.">
+<link rel="canonical" href="https://l1ght41.github.io/cyber-ai-briefing/posts/2026-12-05.html">
+<meta property="og:title" content="TeamCity auth bypass exploited a day after disclosure, the UK moves to ban public-sector ransom payments, and MI6&#x27;s chief calls for AI crisis hotlines with China | Signal &amp; Shield">
+<meta property="og:description" content="Attackers began going after a critical JetBrains TeamCity flaw within a day of its disclosure, and CISA flagged exploited PingIDM and Azure API Management bugs. The UK announced a targeted ransomware payment ban, while the INC group claimed large thefts from Nvidia and Accenture. On the AI side, MI6&#x27;s chief called for independent pre-release testing and crisis hotlines, a report that OpenAI&#x27;s revenue has stalled hit AI stocks, and Nvidia delayed its quarterly filing.">
+<meta property="og:type" content="article">
+<link rel="alternate" type="application/rss+xml" title="Signal & Shield" href="../feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316181d'/%3E%3Cpath d='M16 6l8 3v6c0 5-3.4 8.8-8 11-4.6-2.2-8-6-8-11V9z' fill='none' stroke='%23e8590c' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="brand" href="../index.html" aria-label="Signal & Shield home">
+      <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M16 4l10 3.6v7.2c0 6-4.2 10.6-10 13.2C10.2 25.4 6 20.8 6 14.8V7.6z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M11 16h3l2-4 2 8 2-4h1" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Signal & Shield</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="../index.html">Briefings</a>
+      <a href="../archive.html">Archive</a>
+      <a href="../about.html">About</a>
+      <a class="nav-cta" href="https://simon-boadi-cybersecurity.pplx.app">Portfolio</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap narrow">
+<p class="kicker">Daily briefing &middot; <time datetime="2026-12-05">Saturday, December 5, 2026</time></p>
+<h1 class="post-title">TeamCity auth bypass exploited a day after disclosure, the UK moves to ban public-sector ransom payments, and MI6&#x27;s chief calls for AI crisis hotlines with China</h1>
+<p class="lede">Attackers began going after a critical JetBrains TeamCity flaw within a day of its disclosure, and CISA flagged exploited PingIDM and Azure API Management bugs. The UK announced a targeted ransomware payment ban, while the INC group claimed large thefts from Nvidia and Accenture. On the AI side, MI6&#x27;s chief called for independent pre-release testing and crisis hotlines, a report that OpenAI&#x27;s revenue has stalled hit AI stocks, and Nvidia delayed its quarterly filing.</p>
+<section class="desk desk-cyber" aria-labelledby="h-cyber">
+  <h2 id="h-cyber"><span class="tag tag-cyber">Cybersecurity</span><span class="count">5 stories</span></h2>
+  <article class="item">
+  <div class="item-num">01</div>
+  <div class="item-body">
+    <h3>Critical TeamCity authentication bypass CVE-2026-136858 exploited one day after disclosure</h3>
+    <p>JetBrains disclosed CVE-2026-136858 (CVSS 9.1) on December 2. It affects all TeamCity On-Premises versions and lets an unauthenticated attacker impersonate an existing build agent, intercept its builds, read the credentials and secrets passed to it, and tamper with build results and artifacts. watchTowr says it saw in-the-wild attempts to take over build agents about a day after disclosure, with attackers guessing agent IDs, which typically start at 1. Fixed versions are 2026.1.7, 2026.2.3 and 2026.3, TeamCity Cloud has already been updated, and a no-restart security patch plugin is available for 2021.2 and later.</p>
+    <p class="why"><strong>Why it matters</strong> A compromised CI server can leak deployment secrets and poison artifacts used by downstream builds. Patch or apply the plugin now, restrict /app/agents to trusted IPs as JetBrains recommends, check the published IOCs, and rotate secrets that build agents have handled.</p>
+    <p class="sources"><span>Sources</span> <a href="https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/" rel="noopener" target="_blank">JetBrains</a>, <a href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/" rel="noopener" target="_blank">SecurityWeek</a>, <a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/" rel="noopener" target="_blank">BleepingComputer</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">02</div>
+  <div class="item-body">
+    <h3>CISA adds two PingIDM flaws and an Azure API Management authorization bug to KEV</h3>
+    <p>On December 4, CISA added three actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog. They are CVE-2026-80325 (incorrect permission assignment) and CVE-2026-80326 (improper preservation of permissions) in Ping Identity PingIDM, and CVE-2026-139934, an incorrect authorization flaw in Microsoft Azure API Management. CISA did not publish CVSS scores in the alert.</p>
+    <p class="why"><strong>Why it matters</strong> Identity management and API gateways sit in front of sensitive data and access decisions, so a permissions flaw there can expose a lot. Apply vendor fixes, review PingIDM role and permission changes, and audit APIM access policies and recent administrative activity.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog" rel="noopener" target="_blank">CISA</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">03</div>
+  <div class="item-body">
+    <h3>UK will ban public-sector bodies and critical infrastructure operators from paying ransoms</h3>
+    <p>On December 3, the UK government announced legislation that will bar public-sector organizations, including hospitals, councils and schools, and critical national infrastructure operators from paying ransoms. According to SecurityWeek, citing the BBC, the ban would also cover data-theft extortion, and organizations that pay could be fined. Medium and large organizations would have to report ransomware attacks within 72 hours and file a follow-up report after 28 days. Organizations outside the ban would have to disclose ransom payments within 24 hours. More detail is due later this month in the National Cyber Action Plan.</p>
+    <p class="why"><strong>Why it matters</strong> This removes payment as an option for covered organizations, so recovery depends entirely on backups, segmentation and tested incident plans. UK-linked organizations should map their reporting obligations now.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban" rel="noopener" target="_blank">GOV.UK</a>, <a href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/" rel="noopener" target="_blank">BleepingComputer</a>, <a href="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/" rel="noopener" target="_blank">SecurityWeek</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">04</div>
+  <div class="item-body">
+    <h3>American Bar Association website has been offline since November 24 amid AI-powered malicious activity</h3>
+    <p>The ABA says it took its website offline proactively on November 24 because of a high volume of AI-powered malicious activity, and it has given no date for restoring it. Membership renewals are suspended in the meantime. A source told BleepingComputer that the ABA had suffered a breach and received an extortion demand. BleepingComputer has not verified that claim, and the ABA declined to say whether data was taken. The Record reports that the Texas Bar also took its site down on December 1 over suspicious activity.</p>
+    <p class="why"><strong>Why it matters</strong> Professional associations hold member and client data and make attractive targets for automated attacks. Expect high-volume, AI-driven probing, and make sure your rate limiting, WAF rules and incident communications can handle a prolonged outage.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/" rel="noopener" target="_blank">BleepingComputer</a>, <a href="https://therecord.media/american-bar-extended-website-outage-ai-attacks" rel="noopener" target="_blank">The Record</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">05</div>
+  <div class="item-body">
+    <h3>INC ransomware claims 650 GB from Nvidia; Accenture says its incident is limited to one client environment</h3>
+    <p>INC Ransomware claimed on its leak site that it stole about 650 GB from Nvidia, including chip software, roadmaps, customer projects with Oracle and Meta, and Vera Rubin prototype material. The group threatened to leak the files in 20 days. The Register has not verified the claim, and Nvidia did not comment. The same group listed Accenture on December 1, claiming more than 35 GB of data. Accenture told SecurityWeek that the incident relates solely to a service delivery environment for one client and is not connected to its other systems.</p>
+    <p class="why"><strong>Why it matters</strong> Both cases show how much exposure sits in third-party and service-delivery environments. Review what data and credentials, such as cloud storage keys, your vendors and integrators hold for you.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398" rel="noopener" target="_blank">The Register</a>, <a href="https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/" rel="noopener" target="_blank">SecurityWeek</a></p>
+  </div>
+</article>
+</section>
+<section class="desk desk-ai" aria-labelledby="h-ai">
+  <h2 id="h-ai"><span class="tag tag-ai">AI & Tech</span><span class="count">5 stories</span></h2>
+  <article class="item">
+  <div class="item-num">01</div>
+  <div class="item-body">
+    <h3>MI6 chief calls for AI crisis hotlines with China and independent testing before model release</h3>
+    <p>In a December 5 speech at the Doha Forum, MI6 chief Blaise Metreweli warned of imminent recursive self-improvement. She said MI6 is tracking risks that AI could accelerate weapons development, attacks on critical infrastructure and attacks on cryptography. According to Bloomberg, she called for crisis hotlines between the West and China. ITV reports that she asked developers to give independent evaluators access before release, to support defense where models have serious offensive capability, and to keep a human accountable for consequential decisions.</p>
+    <p class="why"><strong>Why it matters</strong> Pre-release evaluation and human accountability are becoming mainstream expectations from security agencies as well as from regulators. Teams shipping agentic systems should document where humans stay in the loop.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026" rel="noopener" target="_blank">GOV.UK</a>, <a href="https://bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger" rel="noopener" target="_blank">Bloomberg</a>, <a href="https://www.itv.com/news/2026-12-05/mi6-chief-calls-for-safeguards-to-stop-ai-slipping-out-of-human-control" rel="noopener" target="_blank">ITV News</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">02</div>
+  <div class="item-body">
+    <h3>Report that OpenAI&#x27;s revenue stalled at a $50 billion run rate sparks a global AI stock selloff</h3>
+    <p>The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, roughly 20% below its internal quarterly target. It said growth has stalled since the end of the third quarter, largely because of a sluggish debut for GPT-6.2. Bloomberg says the report triggered a global slump in AI stocks.</p>
+    <p class="why"><strong>Why it matters</strong> Slower revenue at the largest lab could affect pricing, rate limits and product priorities for teams that build on its APIs. Avoid hard dependency on a single model provider.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says" rel="noopener" target="_blank">Bloomberg</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">03</div>
+  <div class="item-body">
+    <h3>Nvidia delays its 10-Q, citing material weaknesses and an investigation that includes export-control questions</h3>
+    <p>Nvidia said on December 4 that it would miss its SEC deadline for its fiscal third-quarter 10-Q and expects to file by Wednesday. The company disclosed material weaknesses in its financial-reporting controls and said it had failed to set an appropriate tone at the top. Independent directors have retained outside counsel to investigate Jensen Huang&#x27;s relationship with a former Megaspeed executive, other workplace relationships, and whether export control rules were violated, according to CNBC.</p>
+    <p class="why"><strong>Why it matters</strong> This follows the smuggling admission we covered yesterday and could increase pressure for chip export controls in the NDAA. Watch for supply and compliance changes that affect GPU procurement.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html" rel="noopener" target="_blank">CNBC</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">04</div>
+  <div class="item-body">
+    <h3>Inference startup Baseten raises $3 billion at up to a $30 billion valuation</h3>
+    <p>Baseten raised a $3 billion Series G in two tranches, at $26 billion and $30 billion valuations, led by Sands Capital and Altimeter Capital, with Nvidia among the other investors, according to TechCrunch. The round comes six months after a $1.5 billion raise. Baseten says its annual revenue run rate has tripled. The company sells inference infrastructure, including an AI gateway, guardrails and sandboxes for agents, and its Loops product handles post-training of open-weight models.</p>
+    <p class="why"><strong>Why it matters</strong> Investors are betting heavily on the infrastructure layer that runs models in production. Gateways and agent sandboxes are also where security controls for AI apps increasingly live, so evaluate them as part of your security stack.</p>
+    <p class="sources"><span>Sources</span> <a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" rel="noopener" target="_blank">TechCrunch</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">05</div>
+  <div class="item-body">
+    <h3>MiniMax releases M4, a 2.7-trillion-parameter model designed to run on Chinese chips</h3>
+    <p>MiniMax unveiled M4, a 2.7 trillion parameter foundation model designed to run better on Chinese chips. The company claims high capability among open-weight peers in coding and agentic tasks, which Bloomberg has not independently verified. Bloomberg describes M4 as the first major upgrade from a Chinese lab since the latest US curbs on China&#x27;s access to AI accelerators. MiniMax shares jumped 48%.</p>
+    <p class="why"><strong>Why it matters</strong> Chinese labs are adapting to export controls rather than stalling. Before adopting any open-weight model, assess its provenance, licensing and data-handling.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips" rel="noopener" target="_blank">Bloomberg</a></p>
+  </div>
+</article>
+</section>
+<aside class="takeaway"><h2>The takeaway</h2><p>The TeamCity exploitation shows that the gap between disclosure and attack is now about a day, so CI/CD servers need the same emergency patching as edge devices. With the UK removing ransom payment as an option and AI-driven attacks hitting organizations like the ABA, recovery capability and outage planning matter more than ever.</p></aside>
+<nav class="post-nav" aria-label="Briefing navigation"><a class="older" href="2026-12-04.html">Older: Friday, December 4, 2026 &rarr;</a></nav>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>Signal & Shield &middot; A daily briefing on cybersecurity and AI, by Simon Boadi.</p>
+    <p><a href="https://simon-boadi-cybersecurity.pplx.app">Portfolio</a> &middot; <a href="../feed.xml">RSS</a> &middot; Summaries link to original reporting; read the sources for full detail.</p>
+  </div>
+</footer>
+</body>
+</html>

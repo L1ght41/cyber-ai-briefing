@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-05",
+  "title": "TeamCity auth bypass exploited a day after disclosure, the UK moves to ban public-sector ransom payments, and MI6's chief calls for AI crisis hotlines with China",
+  "summary": "Attackers began going after a critical JetBrains TeamCity flaw within a day of its disclosure, and CISA flagged exploited PingIDM and Azure API Management bugs. The UK announced a targeted ransomware payment ban, while the INC group claimed large thefts from Nvidia and Accenture. On the AI side, MI6's chief called for independent pre-release testing and crisis hotlines, a report that OpenAI's revenue has stalled hit AI stocks, and Nvidia delayed its quarterly filing.",
+  "sections": [
+    {
+      "key": "cyber",
+      "items": [
+        {
+          "headline": "Critical TeamCity authentication bypass CVE-2026-136858 exploited one day after disclosure",
+          "body": "JetBrains disclosed CVE-2026-136858 (CVSS 9.1) on December 2. It affects all TeamCity On-Premises versions and lets an unauthenticated attacker impersonate an existing build agent, intercept its builds, read the credentials and secrets passed to it, and tamper with build results and artifacts. watchTowr says it saw in-the-wild attempts to take over build agents about a day after disclosure, with attackers guessing agent IDs, which typically start at 1. Fixed versions are 2026.1.7, 2026.2.3 and 2026.3, TeamCity Cloud has already been updated, and a no-restart security patch plugin is available for 2021.2 and later.",
+          "why": "A compromised CI server can leak deployment secrets and poison artifacts used by downstream builds. Patch or apply the plugin now, restrict /app/agents to trusted IPs as JetBrains recommends, check the published IOCs, and rotate secrets that build agents have handled.",
+          "sources": [
+            {"name": "JetBrains", "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/"},
+            {"name": "SecurityWeek", "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"},
+            {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"}
+          ]
+        },
+        {
+          "headline": "CISA adds two PingIDM flaws and an Azure API Management authorization bug to KEV",
+          "body": "On December 4, CISA added three actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog. They are CVE-2026-80325 (incorrect permission assignment) and CVE-2026-80326 (improper preservation of permissions) in Ping Identity PingIDM, and CVE-2026-139934, an incorrect authorization flaw in Microsoft Azure API Management. CISA did not publish CVSS scores in the alert.",
+          "why": "Identity management and API gateways sit in front of sensitive data and access decisions, so a permissions flaw there can expose a lot. Apply vendor fixes, review PingIDM role and permission changes, and audit APIM access policies and recent administrative activity.",
+          "sources": [
+            {"name": "CISA", "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"}
+          ]
+        },
+        {
+          "headline": "UK will ban public-sector bodies and critical infrastructure operators from paying ransoms",
+          "body": "On December 3, the UK government announced legislation that will bar public-sector organizations, including hospitals, councils and schools, and critical national infrastructure operators from paying ransoms. According to SecurityWeek, citing the BBC, the ban would also cover data-theft extortion, and organizations that pay could be fined. Medium and large organizations would have to report ransomware attacks within 72 hours and file a follow-up report after 28 days. Organizations outside the ban would have to disclose ransom payments within 24 hours. More detail is due later this month in the National Cyber Action Plan.",
+          "why": "This removes payment as an option for covered organizations, so recovery depends entirely on backups, segmentation and tested incident plans. UK-linked organizations should map their reporting obligations now.",
+          "sources": [
+            {"name": "GOV.UK", "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban"},
+            {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"},
+            {"name": "SecurityWeek", "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"}
+          ]
+        },
+        {
+          "headline": "American Bar Association website has been offline since November 24 amid AI-powered malicious activity",
+          "body": "The ABA says it took its website offline proactively on November 24 because of a high volume of AI-powered malicious activity, and it has given no date for restoring it. Membership renewals are suspended in the meantime. A source told BleepingComputer that the ABA had suffered a breach and received an extortion demand. BleepingComputer has not verified that claim, and the ABA declined to say whether data was taken. The Record reports that the Texas Bar also took its site down on December 1 over suspicious activity.",
+          "why": "Professional associations hold member and client data and make attractive targets for automated attacks. Expect high-volume, AI-driven probing, and make sure your rate limiting, WAF rules and incident communications can handle a prolonged outage.",
+          "sources": [
+            {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"},
+            {"name": "The Record", "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"}
+          ]
+        },
+        {
+          "headline": "INC ransomware claims 650 GB from Nvidia; Accenture says its incident is limited to one client environment",
+          "body": "INC Ransomware claimed on its leak site that it stole about 650 GB from Nvidia, including chip software, roadmaps, customer projects with Oracle and Meta, and Vera Rubin prototype material. The group threatened to leak the files in 20 days. The Register has not verified the claim, and Nvidia did not comment. The same group listed Accenture on December 1, claiming more than 35 GB of data. Accenture told SecurityWeek that the incident relates solely to a service delivery environment for one client and is not connected to its other systems.",
+          "why": "Both cases show how much exposure sits in third-party and service-delivery environments. Review what data and credentials, such as cloud storage keys, your vendors and integrators hold for you.",
+          "sources": [
+            {"name": "The Register", "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398"},
+            {"name": "SecurityWeek", "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"}
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "items": [
+        {
+          "headline": "MI6 chief calls for AI crisis hotlines with China and independent testing before model release",
+          "body": "In a December 5 speech at the Doha Forum, MI6 chief Blaise Metreweli warned of imminent recursive self-improvement. She said MI6 is tracking risks that AI could accelerate weapons development, attacks on critical infrastructure and attacks on cryptography. According to Bloomberg, she called for crisis hotlines between the West and China. ITV reports that she asked developers to give independent evaluators access before release, to support defense where models have serious offensive capability, and to keep a human accountable for consequential decisions.",
+          "why": "Pre-release evaluation and human accountability are becoming mainstream expectations from security agencies as well as from regulators. Teams shipping agentic systems should document where humans stay in the loop.",
+          "sources": [
+            {"name": "GOV.UK", "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026"},
+            {"name": "Bloomberg", "url": "https://bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger"},
+            {"name": "ITV News", "url": "https://www.itv.com/news/2026-12-05/mi6-chief-calls-for-safeguards-to-stop-ai-slipping-out-of-human-control"}
+          ]
+        },
+        {
+          "headline": "Report that OpenAI's revenue stalled at a $50 billion run rate sparks a global AI stock selloff",
+          "body": "The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, roughly 20% below its internal quarterly target. It said growth has stalled since the end of the third quarter, largely because of a sluggish debut for GPT-6.2. Bloomberg says the report triggered a global slump in AI stocks.",
+          "why": "Slower revenue at the largest lab could affect pricing, rate limits and product priorities for teams that build on its APIs. Avoid hard dependency on a single model provider.",
+          "sources": [
+            {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"}
+          ]
+        },
+        {
+          "headline": "Nvidia delays its 10-Q, citing material weaknesses and an investigation that includes export-control questions",
+          "body": "Nvidia said on December 4 that it would miss its SEC deadline for its fiscal third-quarter 10-Q and expects to file by Wednesday. The company disclosed material weaknesses in its financial-reporting controls and said it had failed to set an appropriate tone at the top. Independent directors have retained outside counsel to investigate Jensen Huang's relationship with a former Megaspeed executive, other workplace relationships, and whether export control rules were violated, according to CNBC.",
+          "why": "This follows the smuggling admission we covered yesterday and could increase pressure for chip export controls in the NDAA. Watch for supply and compliance changes that affect GPU procurement.",
+          "sources": [
+            {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"}
+          ]
+        },
+        {
+          "headline": "Inference startup Baseten raises $3 billion at up to a $30 billion valuation",
+          "body": "Baseten raised a $3 billion Series G in two tranches, at $26 billion and $30 billion valuations, led by Sands Capital and Altimeter Capital, with Nvidia among the other investors, according to TechCrunch. The round comes six months after a $1.5 billion raise. Baseten says its annual revenue run rate has tripled. The company sells inference infrastructure, including an AI gateway, guardrails and sandboxes for agents, and its Loops product handles post-training of open-weight models.",
+          "why": "Investors are betting heavily on the infrastructure layer that runs models in production. Gateways and agent sandboxes are also where security controls for AI apps increasingly live, so evaluate them as part of your security stack.",
+          "sources": [
+            {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"}
+          ]
+        },
+        {
+          "headline": "MiniMax releases M4, a 2.7-trillion-parameter model designed to run on Chinese chips",
+          "body": "MiniMax unveiled M4, a 2.7 trillion parameter foundation model designed to run better on Chinese chips. The company claims high capability among open-weight peers in coding and agentic tasks, which Bloomberg has not independently verified. Bloomberg describes M4 as the first major upgrade from a Chinese lab since the latest US curbs on China's access to AI accelerators. MiniMax shares jumped 48%.",
+          "why": "Chinese labs are adapting to export controls rather than stalling. Before adopting any open-weight model, assess its provenance, licensing and data-handling.",
+          "sources": [
+            {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips"}
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaway": "The TeamCity exploitation shows that the gap between disclosure and attack is now about a day, so CI/CD servers need the same emergency patching as edge devices. With the UK removing ransom payment as an option and AI-driven attacks hitting organizations like the ABA, recovery capability and outage planning matter more than ever."
+}

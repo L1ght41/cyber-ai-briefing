@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Signal &amp; Shield | Daily cybersecurity &amp; AI briefing</title>
-<meta name="description" content="DoorDash says attackers using automated AI tools exploited a vulnerability and stole user contact data. A 21-year-old Linux netfilter flaw can let crafted IPv6 packets bypass firewall rules, and CISA added an exploited Acronis Backup plugin flaw to its KEV catalog. In AI, Jensen Huang acknowledged chip smuggling at a public Senate hearing, eight tech companies urged rapid post-quantum migration, Sen. Adam Schiff introduced the MONITOR Act, and DeepSeek set conditions for withholding open weights.">
+<meta name="description" content="Attackers began going after a critical JetBrains TeamCity flaw within a day of its disclosure, and CISA flagged exploited PingIDM and Azure API Management bugs. The UK announced a targeted ransomware payment ban, while the INC group claimed large thefts from Nvidia and Accenture. On the AI side, MI6&#x27;s chief called for independent pre-release testing and crisis hotlines, a report that OpenAI&#x27;s revenue has stalled hit AI stocks, and Nvidia delayed its quarterly filing.">
 <link rel="canonical" href="https://l1ght41.github.io/cyber-ai-briefing/">
 <meta property="og:title" content="Signal &amp; Shield | Daily cybersecurity &amp; AI briefing">
-<meta property="og:description" content="DoorDash says attackers using automated AI tools exploited a vulnerability and stole user contact data. A 21-year-old Linux netfilter flaw can let crafted IPv6 packets bypass firewall rules, and CISA added an exploited Acronis Backup plugin flaw to its KEV catalog. In AI, Jensen Huang acknowledged chip smuggling at a public Senate hearing, eight tech companies urged rapid post-quantum migration, Sen. Adam Schiff introduced the MONITOR Act, and DeepSeek set conditions for withholding open weights.">
+<meta property="og:description" content="Attackers began going after a critical JetBrains TeamCity flaw within a day of its disclosure, and CISA flagged exploited PingIDM and Azure API Management bugs. The UK announced a targeted ransomware payment ban, while the INC group claimed large thefts from Nvidia and Accenture. On the AI side, MI6&#x27;s chief called for independent pre-release testing and crisis hotlines, a report that OpenAI&#x27;s revenue has stalled hit AI stocks, and Nvidia delayed its quarterly filing.">
 <meta property="og:type" content="article">
 <link rel="alternate" type="application/rss+xml" title="Signal & Shield" href="feed.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316181d'/%3E%3Cpath d='M16 6l8 3v6c0 5-3.4 8.8-8 11-4.6-2.2-8-6-8-11V9z' fill='none' stroke='%23e8590c' stroke-width='2.4'/%3E%3C/svg%3E">
@@ -35,10 +35,10 @@
 <main id="main">
 <section class="hero">
   <div class="wrap">
-    <p class="kicker">Today's briefing &middot; <time datetime="2026-12-04">Friday, December 4, 2026</time></p>
-    <h1><a href="posts/2026-12-04.html">DoorDash discloses an AI-powered breach, Jensen Huang admits Nvidia chips were smuggled into China, and big tech urges an urgent move to post-quantum encryption</a></h1>
-    <p class="lede">DoorDash says attackers using automated AI tools exploited a vulnerability and stole user contact data. A 21-year-old Linux netfilter flaw can let crafted IPv6 packets bypass firewall rules, and CISA added an exploited Acronis Backup plugin flaw to its KEV catalog. In AI, Jensen Huang acknowledged chip smuggling at a public Senate hearing, eight tech companies urged rapid post-quantum migration, Sen. Adam Schiff introduced the MONITOR Act, and DeepSeek set conditions for withholding open weights.</p>
-    <p><a class="btn" href="posts/2026-12-04.html">Read today's briefing</a></p>
+    <p class="kicker">Today's briefing &middot; <time datetime="2026-12-05">Saturday, December 5, 2026</time></p>
+    <h1><a href="posts/2026-12-05.html">TeamCity auth bypass exploited a day after disclosure, the UK moves to ban public-sector ransom payments, and MI6&#x27;s chief calls for AI crisis hotlines with China</a></h1>
+    <p class="lede">Attackers began going after a critical JetBrains TeamCity flaw within a day of its disclosure, and CISA flagged exploited PingIDM and Azure API Management bugs. The UK announced a targeted ransomware payment ban, while the INC group claimed large thefts from Nvidia and Accenture. On the AI side, MI6&#x27;s chief called for independent pre-release testing and crisis hotlines, a report that OpenAI&#x27;s revenue has stalled hit AI stocks, and Nvidia delayed its quarterly filing.</p>
+    <p><a class="btn" href="posts/2026-12-05.html">Read today's briefing</a></p>
   </div>
 </section>
 <div class="wrap narrow">
@@ -47,84 +47,96 @@
   <article class="item">
   <div class="item-num">01</div>
   <div class="item-body">
-    <h3>DoorDash says attackers used automated AI tools to breach its systems and steal user data</h3>
-    <p>DoorDash is notifying users after attackers probed its systems for vulnerabilities between October 22 and November 25, then used automated AI tools to exploit one. Exposed data is mostly names, email addresses, phone numbers, delivery addresses and drop-off locations. For some drivers it also includes delivery counts and referral bonus amounts. DoorDash says passwords, full bank details, payment cards and driver&#x27;s license data were not accessed, and it has not said how many users were affected.</p>
-    <p class="why"><strong>Why it matters</strong> This is another large consumer platform naming AI-assisted exploitation as the cause of a breach. Delivery addresses and phone numbers make convincing smishing lures, so expect follow-on scams.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/" rel="noopener" target="_blank">BleepingComputer</a></p>
+    <h3>Critical TeamCity authentication bypass CVE-2026-136858 exploited one day after disclosure</h3>
+    <p>JetBrains disclosed CVE-2026-136858 (CVSS 9.1) on December 2. It affects all TeamCity On-Premises versions and lets an unauthenticated attacker impersonate an existing build agent, intercept its builds, read the credentials and secrets passed to it, and tamper with build results and artifacts. watchTowr says it saw in-the-wild attempts to take over build agents about a day after disclosure, with attackers guessing agent IDs, which typically start at 1. Fixed versions are 2026.1.7, 2026.2.3 and 2026.3, TeamCity Cloud has already been updated, and a no-restart security patch plugin is available for 2021.2 and later.</p>
+    <p class="why"><strong>Why it matters</strong> A compromised CI server can leak deployment secrets and poison artifacts used by downstream builds. Patch or apply the plugin now, restrict /app/agents to trusted IPs as JetBrains recommends, check the published IOCs, and rotate secrets that build agents have handled.</p>
+    <p class="sources"><span>Sources</span> <a href="https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/" rel="noopener" target="_blank">JetBrains</a>, <a href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/" rel="noopener" target="_blank">SecurityWeek</a>, <a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/" rel="noopener" target="_blank">BleepingComputer</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">02</div>
   <div class="item-body">
-    <h3>21-year-old Linux netfilter flaw lets crafted IPv6 fragments bypass firewall rules</h3>
-    <p>CVE-2026-139281 in the Linux kernel&#x27;s netfilter connection tracking causes an offset overflow when reassembling IPv6 fragments with long extension headers. As a result, conntrack can misclassify traffic, for example logging it as DNS on UDP 53 while delivering it to another port. The bug dates to kernel 2.6.15 (2006) and was reported by ANSSI&#x27;s Jérémy Jean. Red Hat rates it critical (CVSS 9.1) and Canonical rates it medium. Fixes are in kernels 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1.</p>
-    <p class="why"><strong>Why it matters</strong> Firewall rules that rely on connection tracking may not hold on IPv6. Where distribution patches lag, Red Hat recommends disabling IPv6 on systems that don&#x27;t need it.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/" rel="noopener" target="_blank">BleepingComputer</a></p>
+    <h3>CISA adds two PingIDM flaws and an Azure API Management authorization bug to KEV</h3>
+    <p>On December 4, CISA added three actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog. They are CVE-2026-80325 (incorrect permission assignment) and CVE-2026-80326 (improper preservation of permissions) in Ping Identity PingIDM, and CVE-2026-139934, an incorrect authorization flaw in Microsoft Azure API Management. CISA did not publish CVSS scores in the alert.</p>
+    <p class="why"><strong>Why it matters</strong> Identity management and API gateways sit in front of sensitive data and access decisions, so a permissions flaw there can expose a lot. Apply vendor fixes, review PingIDM role and permission changes, and audit APIM access policies and recent administrative activity.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog" rel="noopener" target="_blank">CISA</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">03</div>
   <div class="item-body">
-    <h3>CISA adds exploited Acronis Backup plugin flaw for cPanel, WHM and Plesk to its KEV catalog</h3>
-    <p>CISA added CVE-2026-87887, an incorrect authorization flaw in the Acronis Backup plugin for cPanel and WHM and the extension for Plesk, to its Known Exploited Vulnerabilities catalog. The flaw lets unprivileged remote attackers access sensitive information. Acronis says it has detected limited, targeted exploitation against cPanel and WHM deployments. Affected versions include the cPanel/WHM plugin before build 1.9.3.1031 and version 1.9.4, and the Plesk extension before 1.8.12.659.</p>
-    <p class="why"><strong>Why it matters</strong> Backup integrations in hosting control panels can expose data from many tenants at once. Hosting providers should apply hotfixes now and review backup access logs.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887" rel="noopener" target="_blank">CISA KEV Catalog</a>, <a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/" rel="noopener" target="_blank">BleepingComputer</a>, <a href="https://www.tenable.com/cve/CVE-2026-87887" rel="noopener" target="_blank">Tenable</a></p>
+    <h3>UK will ban public-sector bodies and critical infrastructure operators from paying ransoms</h3>
+    <p>On December 3, the UK government announced legislation that will bar public-sector organizations, including hospitals, councils and schools, and critical national infrastructure operators from paying ransoms. According to SecurityWeek, citing the BBC, the ban would also cover data-theft extortion, and organizations that pay could be fined. Medium and large organizations would have to report ransomware attacks within 72 hours and file a follow-up report after 28 days. Organizations outside the ban would have to disclose ransom payments within 24 hours. More detail is due later this month in the National Cyber Action Plan.</p>
+    <p class="why"><strong>Why it matters</strong> This removes payment as an option for covered organizations, so recovery depends entirely on backups, segmentation and tested incident plans. UK-linked organizations should map their reporting obligations now.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban" rel="noopener" target="_blank">GOV.UK</a>, <a href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/" rel="noopener" target="_blank">BleepingComputer</a>, <a href="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/" rel="noopener" target="_blank">SecurityWeek</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">04</div>
   <div class="item-body">
-    <h3>ReLeak zero-click prompt injection attacks could pull confidential email data from Microsoft 365 Copilot</h3>
-    <p>Cato AI Labs demonstrated three zero-click attack chains, called ReLeak, in which an unread malicious email is retrieved by Copilot while it handles a normal user request. The attacks exfiltrated data through a Bing-relayed image URL, a link saved to OneDrive or SharePoint that background processing fetched, and code interpreter requests that reached an attacker server despite documented sandbox restrictions. Microsoft patched all three by November 15, and Cato says it knows of no exploitation in the wild.</p>
-    <p class="why"><strong>Why it matters</strong> Any content an AI assistant can retrieve is part of its attack surface. Review Copilot&#x27;s data permissions and egress controls, not just your email filtering.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/" rel="noopener" target="_blank">BleepingComputer</a></p>
+    <h3>American Bar Association website has been offline since November 24 amid AI-powered malicious activity</h3>
+    <p>The ABA says it took its website offline proactively on November 24 because of a high volume of AI-powered malicious activity, and it has given no date for restoring it. Membership renewals are suspended in the meantime. A source told BleepingComputer that the ABA had suffered a breach and received an extortion demand. BleepingComputer has not verified that claim, and the ABA declined to say whether data was taken. The Record reports that the Texas Bar also took its site down on December 1 over suspicious activity.</p>
+    <p class="why"><strong>Why it matters</strong> Professional associations hold member and client data and make attractive targets for automated attacks. Expect high-volume, AI-driven probing, and make sure your rate limiting, WAF rules and incident communications can handle a prolonged outage.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/" rel="noopener" target="_blank">BleepingComputer</a>, <a href="https://therecord.media/american-bar-extended-website-outage-ai-attacks" rel="noopener" target="_blank">The Record</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">05</div>
   <div class="item-body">
-    <h3>Public GitHub commit history exposes two years of a Chinese espionage group&#x27;s tasking</h3>
-    <p>Apiiro decoded more than 80,000 commands that the group tracked by Sophos as Bronze Sandcastle sent to its GitDoor implant through public GitHub repositories. The commands were deleted hours later but remained in commit history. Apiiro identified 104 repositories run by regional teams and activity against organizations in 23 countries. Targets included all three of Taiwan&#x27;s main political parties, the Philippine Coast Guard and a US web developer. Apiiro notes that a command is not proof the action succeeded.</p>
-    <p class="why"><strong>Why it matters</strong> Abuse of trusted SaaS for command and control blends in with normal traffic. Monitor for unusual GitHub, SharePoint and messaging API traffic from servers and endpoints.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/" rel="noopener" target="_blank">SecurityWeek</a></p>
+    <h3>INC ransomware claims 650 GB from Nvidia; Accenture says its incident is limited to one client environment</h3>
+    <p>INC Ransomware claimed on its leak site that it stole about 650 GB from Nvidia, including chip software, roadmaps, customer projects with Oracle and Meta, and Vera Rubin prototype material. The group threatened to leak the files in 20 days. The Register has not verified the claim, and Nvidia did not comment. The same group listed Accenture on December 1, claiming more than 35 GB of data. Accenture told SecurityWeek that the incident relates solely to a service delivery environment for one client and is not connected to its other systems.</p>
+    <p class="why"><strong>Why it matters</strong> Both cases show how much exposure sits in third-party and service-delivery environments. Review what data and credentials, such as cloud storage keys, your vendors and integrators hold for you.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398" rel="noopener" target="_blank">The Register</a>, <a href="https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/" rel="noopener" target="_blank">SecurityWeek</a></p>
   </div>
 </article>
 </section>
 <section class="desk desk-ai" aria-labelledby="h-ai">
-  <h2 id="h-ai"><span class="tag tag-ai">AI & Tech</span><span class="count">4 stories</span></h2>
+  <h2 id="h-ai"><span class="tag tag-ai">AI & Tech</span><span class="count">5 stories</span></h2>
   <article class="item">
   <div class="item-num">01</div>
   <div class="item-body">
-    <h3>Jensen Huang admits Nvidia chips were smuggled into China at a bruising Senate hearing</h3>
-    <p>At a Senate Banking Committee hearing of roughly three hours, Nvidia CEO Jensen Huang said, &quot;Regretfully, I do believe that computers are being smuggled with our chips in it,&quot; reversing the company&#x27;s long-standing denials. He said he learned of a US investigation into Megaspeed in 2024, and that Nvidia placed it on a no-sell list in June 2025. Senators from both parties questioned his judgment. NPR reports that senators called for subpoenas of Nvidia&#x27;s board and Commerce Secretary Howard Lutnick.</p>
-    <p class="why"><strong>Why it matters</strong> An admission of diversion from the leading AI chip vendor strengthens the case for chip-location tracking and tighter export controls in pending legislation.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony" rel="noopener" target="_blank">NPR</a></p>
+    <h3>MI6 chief calls for AI crisis hotlines with China and independent testing before model release</h3>
+    <p>In a December 5 speech at the Doha Forum, MI6 chief Blaise Metreweli warned of imminent recursive self-improvement. She said MI6 is tracking risks that AI could accelerate weapons development, attacks on critical infrastructure and attacks on cryptography. According to Bloomberg, she called for crisis hotlines between the West and China. ITV reports that she asked developers to give independent evaluators access before release, to support defense where models have serious offensive capability, and to keep a human accountable for consequential decisions.</p>
+    <p class="why"><strong>Why it matters</strong> Pre-release evaluation and human accountability are becoming mainstream expectations from security agencies as well as from regulators. Teams shipping agentic systems should document where humans stay in the loop.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026" rel="noopener" target="_blank">GOV.UK</a>, <a href="https://bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger" rel="noopener" target="_blank">Bloomberg</a>, <a href="https://www.itv.com/news/2026-12-05/mi6-chief-calls-for-safeguards-to-stop-ai-slipping-out-of-human-control" rel="noopener" target="_blank">ITV News</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">02</div>
   <div class="item-body">
-    <h3>Amazon, Apple, Google, Microsoft, OpenAI, Anthropic and others urge rapid post-quantum migration</h3>
-    <p>In a rare joint statement, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle cited this week&#x27;s US agency advisory and urged organizations to accelerate their move to post-quantum cryptography as soon as possible. Cloudflare CEO Matthew Prince wrote that the companies were briefed on something urgent and told users to assume anything using RSA or elliptic curve cryptography is at risk. Fortune notes that the government statement said recent AI advances pose no immediate and widespread threat.</p>
-    <p class="why"><strong>Why it matters</strong> The vendors that run most of the internet&#x27;s TLS and signing infrastructure are now aligned. Start prioritizing RSA and ECC dependencies in certificates, VPNs and code signing.</p>
-    <p class="sources"><span>Sources</span> <a href="https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement" rel="noopener" target="_blank">Fortune</a></p>
+    <h3>Report that OpenAI&#x27;s revenue stalled at a $50 billion run rate sparks a global AI stock selloff</h3>
+    <p>The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, roughly 20% below its internal quarterly target. It said growth has stalled since the end of the third quarter, largely because of a sluggish debut for GPT-6.2. Bloomberg says the report triggered a global slump in AI stocks.</p>
+    <p class="why"><strong>Why it matters</strong> Slower revenue at the largest lab could affect pricing, rate limits and product priorities for teams that build on its APIs. Avoid hard dependency on a single model provider.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says" rel="noopener" target="_blank">Bloomberg</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">03</div>
   <div class="item-body">
-    <h3>Sen. Schiff introduces the MONITOR Act to put government-assigned monitors inside frontier AI labs</h3>
-    <p>Sen. Adam Schiff&#x27;s MONITOR Act would create an AI Assurance Office at Commerce, with NIST&#x27;s CAISSI as its technical evaluation body. It would require frontier developers to file safety plans with pause thresholds and would place licensed independent monitors inside labs with continuous access. Independent pre-deployment testing for risks such as cyberattacks and loss of control would be mandatory, and critical safety incidents would have to be reported within 24 to 72 hours. Penalties could reach $1 million per violation per day.</p>
-    <p class="why"><strong>Why it matters</strong> It is the most detailed federal proposal yet that matches the embedded-evaluator ideas labs themselves floated this week. Watch whether it gains bipartisan cosponsors in the new Congress.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/" rel="noopener" target="_blank">Office of Sen. Adam Schiff</a></p>
+    <h3>Nvidia delays its 10-Q, citing material weaknesses and an investigation that includes export-control questions</h3>
+    <p>Nvidia said on December 4 that it would miss its SEC deadline for its fiscal third-quarter 10-Q and expects to file by Wednesday. The company disclosed material weaknesses in its financial-reporting controls and said it had failed to set an appropriate tone at the top. Independent directors have retained outside counsel to investigate Jensen Huang&#x27;s relationship with a former Megaspeed executive, other workplace relationships, and whether export control rules were violated, according to CNBC.</p>
+    <p class="why"><strong>Why it matters</strong> This follows the smuggling admission we covered yesterday and could increase pressure for chip export controls in the NDAA. Watch for supply and compliance changes that affect GPU procurement.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html" rel="noopener" target="_blank">CNBC</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">04</div>
   <div class="item-body">
-    <h3>DeepSeek sets conditions for withholding its most capable models from open release</h3>
-    <p>DeepSeek published a policy with three risk levels. For models that match or surpass leading systems in cyberattacks, chemical and biological threats, harmful manipulation or loss of control, public downloads may not proceed unless its red-line assessment documents a margin of safety. Reuters reports that DeepSeek will test models intended for download without the extra safety filters used in its online services.</p>
-    <p class="why"><strong>Why it matters</strong> If the leading Chinese open-weight lab gates its frontier releases, the supply of highly capable unrestricted models that attackers can run locally may narrow.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/" rel="noopener" target="_blank">Reuters</a>, <a href="https://bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues" rel="noopener" target="_blank">Bloomberg</a></p>
+    <h3>Inference startup Baseten raises $3 billion at up to a $30 billion valuation</h3>
+    <p>Baseten raised a $3 billion Series G in two tranches, at $26 billion and $30 billion valuations, led by Sands Capital and Altimeter Capital, with Nvidia among the other investors, according to TechCrunch. The round comes six months after a $1.5 billion raise. Baseten says its annual revenue run rate has tripled. The company sells inference infrastructure, including an AI gateway, guardrails and sandboxes for agents, and its Loops product handles post-training of open-weight models.</p>
+    <p class="why"><strong>Why it matters</strong> Investors are betting heavily on the infrastructure layer that runs models in production. Gateways and agent sandboxes are also where security controls for AI apps increasingly live, so evaluate them as part of your security stack.</p>
+    <p class="sources"><span>Sources</span> <a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" rel="noopener" target="_blank">TechCrunch</a></p>
+  </div>
+</article><article class="item">
+  <div class="item-num">05</div>
+  <div class="item-body">
+    <h3>MiniMax releases M4, a 2.7-trillion-parameter model designed to run on Chinese chips</h3>
+    <p>MiniMax unveiled M4, a 2.7 trillion parameter foundation model designed to run better on Chinese chips. The company claims high capability among open-weight peers in coding and agentic tasks, which Bloomberg has not independently verified. Bloomberg describes M4 as the first major upgrade from a Chinese lab since the latest US curbs on China&#x27;s access to AI accelerators. MiniMax shares jumped 48%.</p>
+    <p class="why"><strong>Why it matters</strong> Chinese labs are adapting to export controls rather than stalling. Before adopting any open-weight model, assess its provenance, licensing and data-handling.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips" rel="noopener" target="_blank">Bloomberg</a></p>
   </div>
 </article>
 </section>
-<aside class="takeaway"><h2>The takeaway</h2><p>AI-assisted intrusions are now showing up in routine breach notices, and AI assistants themselves are a new path for data exfiltration. The joint push from government and industry on post-quantum cryptography makes crypto inventory a near-term task, not a roadmap item.</p></aside>
+<aside class="takeaway"><h2>The takeaway</h2><p>The TeamCity exploitation shows that the gap between disclosure and attack is now about a day, so CI/CD servers need the same emergency patching as edge devices. With the UK removing ransom payment as an option and AI-driven attacks hitting organizations like the ABA, recovery capability and outage planning matter more than ever.</p></aside>
 </div>
 <section class="recent"><div class="wrap"><h2 class="section-title">Recent briefings</h2><div class="grid"><article class="card">
+  <p class="kicker"><time datetime="2026-12-04">Friday, December 4, 2026</time></p>
+  <h3><a href="posts/2026-12-04.html">DoorDash discloses an AI-powered breach, Jensen Huang admits Nvidia chips were smuggled into China, and big tech urges an urgent move to post-quantum encryption</a></h3>
+  <ul><li>DoorDash says attackers used automated AI tools to breach its systems and steal user data</li><li>21-year-old Linux netfilter flaw lets crafted IPv6 fragments bypass firewall rules</li><li>Jensen Huang admits Nvidia chips were smuggled into China at a bruising Senate hearing</li><li>Amazon, Apple, Google, Microsoft, OpenAI, Anthropic and others urge rapid post-quantum migration</li></ul>
+</article><article class="card">
   <p class="kicker"><time datetime="2026-12-03">Thursday, December 3, 2026</time></p>
   <h3><a href="posts/2026-12-03.html">US agencies urge faster crypto upgrades as frontier AI advances, Osaic Wealth breach hits 3.3 million, and Nvidia&#x27;s top lawyer contradicts Huang</a></h3>
   <ul><li>ONCD, NSA and CISA call for faster crypto upgrades; NSA urges immediate post-quantum transition</li><li>Osaic Wealth breach exposes Social Security and account numbers of 3.3 million people</li><li>Lawmakers say Nvidia&#x27;s general counsel contradicted Huang&#x27;s testimony ahead of today&#x27;s Senate hearing</li><li>House Democrats signal investigations and new rules for AI labs after agentic hacks</li></ul>
@@ -148,10 +160,6 @@
   <p class="kicker"><time datetime="2026-11-28">Saturday, November 28, 2026</time></p>
   <h3><a href="posts/2026-11-28.html">Hackers breach the US Air Force&#x27;s Cloud One platform, SAP confirms a GitHub incident, and 42 states move to block the sale of Character.AI chats</a></h3>
   <ul><li>Hackers breach the US Air Force&#x27;s Cloud One computing platform, Reuters reports</li><li>SAP confirms a security incident after reported theft of employee GitHub tokens</li><li>42 state attorneys general move to block the auction of Character.AI user chats</li><li>OpenAI countersues Apple over trade secrets and pressure on shared suppliers</li></ul>
-</article><article class="card">
-  <p class="kicker"><time datetime="2026-11-27">Friday, November 27, 2026</time></p>
-  <h3><a href="posts/2026-11-27.html">Drupal&#x27;s installer patch leaves a second exploited gap, Microsoft says Salt Typhoon has adopted ARTEX, and Google sets new rules for AI agents in Workspace</a></h3>
-  <ul><li>Drupal warns a second installer flaw is being exploited after last week&#x27;s fix</li><li>Microsoft names Salt Typhoon and North Korean groups among ARTEX users</li><li>Google will require AI agents to reach Workspace data through its MCP servers or CLI</li><li>UK financial regulator says Meta declined joint sandbox testing of its Muse agent</li></ul>
 </article></div>
 <p><a href="archive.html">Full archive &rarr;</a></p></div></section>
 </main>
