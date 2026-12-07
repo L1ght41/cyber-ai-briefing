@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Signal &amp; Shield | Daily cybersecurity &amp; AI briefing</title>
-<meta name="description" content="Attackers began going after a critical JetBrains TeamCity flaw within a day of its disclosure, and CISA flagged exploited PingIDM and Azure API Management bugs. The UK announced a targeted ransomware payment ban, while the INC group claimed large thefts from Nvidia and Accenture. On the AI side, MI6&#x27;s chief called for independent pre-release testing and crisis hotlines, a report that OpenAI&#x27;s revenue has stalled hit AI stocks, and Nvidia delayed its quarterly filing.">
+<meta name="description" content="A weekend cyberattack forced LG Energy Solution to shut its factories worldwide, and Microsoft warned of an exploited Exchange Outlook Web Access flaw that has no patch yet. Principal Financial, Liberty Mutual and South Africa&#x27;s Transnet also disclosed incidents. On the AI side, OpenAI and Anthropic said their unreleased models found long-standing weaknesses in some internet cryptography, the NSA is reportedly weighing limits on AI cryptography research, and lab leaders debated whether and how to pause.">
 <link rel="canonical" href="https://l1ght41.github.io/cyber-ai-briefing/">
 <meta property="og:title" content="Signal &amp; Shield | Daily cybersecurity &amp; AI briefing">
-<meta property="og:description" content="Attackers began going after a critical JetBrains TeamCity flaw within a day of its disclosure, and CISA flagged exploited PingIDM and Azure API Management bugs. The UK announced a targeted ransomware payment ban, while the INC group claimed large thefts from Nvidia and Accenture. On the AI side, MI6&#x27;s chief called for independent pre-release testing and crisis hotlines, a report that OpenAI&#x27;s revenue has stalled hit AI stocks, and Nvidia delayed its quarterly filing.">
+<meta property="og:description" content="A weekend cyberattack forced LG Energy Solution to shut its factories worldwide, and Microsoft warned of an exploited Exchange Outlook Web Access flaw that has no patch yet. Principal Financial, Liberty Mutual and South Africa&#x27;s Transnet also disclosed incidents. On the AI side, OpenAI and Anthropic said their unreleased models found long-standing weaknesses in some internet cryptography, the NSA is reportedly weighing limits on AI cryptography research, and lab leaders debated whether and how to pause.">
 <meta property="og:type" content="article">
 <link rel="alternate" type="application/rss+xml" title="Signal & Shield" href="feed.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316181d'/%3E%3Cpath d='M16 6l8 3v6c0 5-3.4 8.8-8 11-4.6-2.2-8-6-8-11V9z' fill='none' stroke='%23e8590c' stroke-width='2.4'/%3E%3C/svg%3E">
@@ -35,10 +35,10 @@
 <main id="main">
 <section class="hero">
   <div class="wrap">
-    <p class="kicker">Today's briefing &middot; <time datetime="2026-12-05">Saturday, December 5, 2026</time></p>
-    <h1><a href="posts/2026-12-05.html">TeamCity auth bypass exploited a day after disclosure, the UK moves to ban public-sector ransom payments, and MI6&#x27;s chief calls for AI crisis hotlines with China</a></h1>
-    <p class="lede">Attackers began going after a critical JetBrains TeamCity flaw within a day of its disclosure, and CISA flagged exploited PingIDM and Azure API Management bugs. The UK announced a targeted ransomware payment ban, while the INC group claimed large thefts from Nvidia and Accenture. On the AI side, MI6&#x27;s chief called for independent pre-release testing and crisis hotlines, a report that OpenAI&#x27;s revenue has stalled hit AI stocks, and Nvidia delayed its quarterly filing.</p>
-    <p><a class="btn" href="posts/2026-12-05.html">Read today's briefing</a></p>
+    <p class="kicker">Today's briefing &middot; <time datetime="2026-12-07">Monday, December 7, 2026</time></p>
+    <h1><a href="posts/2026-12-07.html">Cyberattack halts LG Energy Solution&#x27;s global production, an unpatched Exchange OWA zero-day is under attack, and OpenAI and Anthropic explain the cryptography weaknesses behind the NSA&#x27;s warning</a></h1>
+    <p class="lede">A weekend cyberattack forced LG Energy Solution to shut its factories worldwide, and Microsoft warned of an exploited Exchange Outlook Web Access flaw that has no patch yet. Principal Financial, Liberty Mutual and South Africa&#x27;s Transnet also disclosed incidents. On the AI side, OpenAI and Anthropic said their unreleased models found long-standing weaknesses in some internet cryptography, the NSA is reportedly weighing limits on AI cryptography research, and lab leaders debated whether and how to pause.</p>
+    <p><a class="btn" href="posts/2026-12-07.html">Read today's briefing</a></p>
   </div>
 </section>
 <div class="wrap narrow">
@@ -47,42 +47,42 @@
   <article class="item">
   <div class="item-num">01</div>
   <div class="item-body">
-    <h3>Critical TeamCity authentication bypass CVE-2026-136858 exploited one day after disclosure</h3>
-    <p>JetBrains disclosed CVE-2026-136858 (CVSS 9.1) on December 2. It affects all TeamCity On-Premises versions and lets an unauthenticated attacker impersonate an existing build agent, intercept its builds, read the credentials and secrets passed to it, and tamper with build results and artifacts. watchTowr says it saw in-the-wild attempts to take over build agents about a day after disclosure, with attackers guessing agent IDs, which typically start at 1. Fixed versions are 2026.1.7, 2026.2.3 and 2026.3, TeamCity Cloud has already been updated, and a no-restart security patch plugin is available for 2021.2 and later.</p>
-    <p class="why"><strong>Why it matters</strong> A compromised CI server can leak deployment secrets and poison artifacts used by downstream builds. Patch or apply the plugin now, restrict /app/agents to trusted IPs as JetBrains recommends, check the published IOCs, and rotate secrets that build agents have handled.</p>
-    <p class="sources"><span>Sources</span> <a href="https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/" rel="noopener" target="_blank">JetBrains</a>, <a href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/" rel="noopener" target="_blank">SecurityWeek</a>, <a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/" rel="noopener" target="_blank">BleepingComputer</a></p>
+    <h3>LG Energy Solution suspends production worldwide after a cyberattack, then restarts 7 of 15 plants</h3>
+    <p>LG Energy Solution says it detected an external cyberattack early on Sunday, December 6, and shut down its network systems preemptively, halting production at its factories worldwide, according to AP. By Monday afternoon in Seoul, 7 of its 15 facilities, all in the United States, had passed inspections and resumed production, Reuters reports. The others will restart in phases. LG CNS, the group&#x27;s IT services arm, said it detected suspected intrusions into cloud-based PC systems it runs for several LG affiliates and has not confirmed any leak of personal or customer data.</p>
+    <p class="why"><strong>Why it matters</strong> The company supplies batteries to Tesla, GM and Hyundai, so a single intrusion now has supply-chain consequences. Shared IT services such as hosted virtual desktops can link affiliates together, so segment them and practice isolating them quickly.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07/" rel="noopener" target="_blank">Reuters</a>, <a href="https://apnews.com/article/ec86433b2652a0286e93b670fc0fda2b" rel="noopener" target="_blank">AP</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">02</div>
   <div class="item-body">
-    <h3>CISA adds two PingIDM flaws and an Azure API Management authorization bug to KEV</h3>
-    <p>On December 4, CISA added three actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog. They are CVE-2026-80325 (incorrect permission assignment) and CVE-2026-80326 (improper preservation of permissions) in Ping Identity PingIDM, and CVE-2026-139934, an incorrect authorization flaw in Microsoft Azure API Management. CISA did not publish CVSS scores in the alert.</p>
-    <p class="why"><strong>Why it matters</strong> Identity management and API gateways sit in front of sensitive data and access decisions, so a permissions flaw there can expose a lot. Apply vendor fixes, review PingIDM role and permission changes, and audit APIM access policies and recent administrative activity.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog" rel="noopener" target="_blank">CISA</a></p>
+    <h3>Microsoft warns of an exploited Exchange OWA flaw, CVE-2026-145693, with no patch yet</h3>
+    <p>Microsoft disclosed CVE-2026-145693 (CVSS 9.3) on December 6 and says it has detected exploitation. A specially crafted email opened in Outlook Web Access can run arbitrary JavaScript in the victim&#x27;s browser if certain interaction conditions are met. That gives an attacker the ability to read or send mail as the user, and no account is needed. The flaw affects all update levels of Exchange Server Subscription Edition, while Exchange Online is not affected. Microsoft has promised a permanent fix but has not given a date. Exchange 2016 and 2019 are out of support and will not be patched.</p>
+    <p class="why"><strong>Why it matters</strong> On-premises OWA is exposed to the internet and read daily, so expect phishing-style exploitation. Apply Microsoft&#x27;s interim mitigations, consider restricting OWA access, and plan to move off Exchange 2016 and 2019.</p>
+    <p class="sources"><span>Sources</span> <a href="https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html" rel="noopener" target="_blank">Security Affairs</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">03</div>
   <div class="item-body">
-    <h3>UK will ban public-sector bodies and critical infrastructure operators from paying ransoms</h3>
-    <p>On December 3, the UK government announced legislation that will bar public-sector organizations, including hospitals, councils and schools, and critical national infrastructure operators from paying ransoms. According to SecurityWeek, citing the BBC, the ban would also cover data-theft extortion, and organizations that pay could be fined. Medium and large organizations would have to report ransomware attacks within 72 hours and file a follow-up report after 28 days. Organizations outside the ban would have to disclose ransom payments within 24 hours. More detail is due later this month in the National Cyber Action Plan.</p>
-    <p class="why"><strong>Why it matters</strong> This removes payment as an option for covered organizations, so recovery depends entirely on backups, segmentation and tested incident plans. UK-linked organizations should map their reporting obligations now.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban" rel="noopener" target="_blank">GOV.UK</a>, <a href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/" rel="noopener" target="_blank">BleepingComputer</a>, <a href="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/" rel="noopener" target="_blank">SecurityWeek</a></p>
+    <h3>Principal Financial Group takes systems offline after detecting suspicious activity</h3>
+    <p>Principal Financial Group, which serves about 83 million customers, says it detected suspicious activity late on December 2 and took systems offline as a precaution. The outage disrupted its website, customer portals, mobile app and call centers for several days. The company says it has mitigated the activity and has found no impact to customer data or accounts so far. It has not said what type of attack it was or how attackers got in.</p>
+    <p class="why"><strong>Why it matters</strong> Financial services firms keep facing extended outages after precautionary shutdowns. Make sure your continuity plans cover customer access and call-center operations, not just backend restoration.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/" rel="noopener" target="_blank">BleepingComputer</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">04</div>
   <div class="item-body">
-    <h3>American Bar Association website has been offline since November 24 amid AI-powered malicious activity</h3>
-    <p>The ABA says it took its website offline proactively on November 24 because of a high volume of AI-powered malicious activity, and it has given no date for restoring it. Membership renewals are suspended in the meantime. A source told BleepingComputer that the ABA had suffered a breach and received an extortion demand. BleepingComputer has not verified that claim, and the ABA declined to say whether data was taken. The Record reports that the Texas Bar also took its site down on December 1 over suspicious activity.</p>
-    <p class="why"><strong>Why it matters</strong> Professional associations hold member and client data and make attractive targets for automated attacks. Expect high-volume, AI-driven probing, and make sure your rate limiting, WAF rules and incident communications can handle a prolonged outage.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/" rel="noopener" target="_blank">BleepingComputer</a>, <a href="https://therecord.media/american-bar-extended-website-outage-ai-attacks" rel="noopener" target="_blank">The Record</a></p>
+    <h3>Liberty Mutual investigates a breach at a claims-photo vendor after extortionists email customers</h3>
+    <p>Liberty Mutual says it is investigating an incident at a third-party vendor used for photo submission in its homeowners claims app. A group called Redwire emailed customers and claimed it had published 47 GB of data, including 165,014 insurance records and 257,063 photos of customers&#x27; homes, on its extortion site. Liberty Mutual says the issue is limited to customers who submitted photos through that process.</p>
+    <p class="why"><strong>Why it matters</strong> Home interior and exterior photos linked to addresses create physical-security risks as well as fraud risks. Vendor contracts should cover data minimization and how long such data is retained.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/" rel="noopener" target="_blank">BleepingComputer</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">05</div>
   <div class="item-body">
-    <h3>INC ransomware claims 650 GB from Nvidia; Accenture says its incident is limited to one client environment</h3>
-    <p>INC Ransomware claimed on its leak site that it stole about 650 GB from Nvidia, including chip software, roadmaps, customer projects with Oracle and Meta, and Vera Rubin prototype material. The group threatened to leak the files in 20 days. The Register has not verified the claim, and Nvidia did not comment. The same group listed Accenture on December 1, claiming more than 35 GB of data. Accenture told SecurityWeek that the incident relates solely to a service delivery environment for one client and is not connected to its other systems.</p>
-    <p class="why"><strong>Why it matters</strong> Both cases show how much exposure sits in third-party and service-delivery environments. Review what data and credentials, such as cloud storage keys, your vendors and integrators hold for you.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398" rel="noopener" target="_blank">The Register</a>, <a href="https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/" rel="noopener" target="_blank">SecurityWeek</a></p>
+    <h3>Transnet declares force majeure at South African container terminals after malware incident</h3>
+    <p>Transnet Port Terminals declared force majeure on Sunday after malicious software led it to isolate one of its terminal operating systems as a precaution. According to Bloomberg, the company said the threat was contained, but operations at its five container terminals in South Africa were affected.</p>
+    <p class="why"><strong>Why it matters</strong> This is the latest of several port incidents this month, following the Port of Rotterdam breach. Operators of terminal operating systems should have tested manual fallback procedures.</p>
+    <p class="sources"><span>Sources</span> <a href="https://bloomberg.com/news/articles/2026-12-06/south-africa-s-transnet-declares-force-majeure-after-cyberattack" rel="noopener" target="_blank">Bloomberg</a></p>
   </div>
 </article>
 </section>
@@ -91,48 +91,52 @@
   <article class="item">
   <div class="item-num">01</div>
   <div class="item-body">
-    <h3>MI6 chief calls for AI crisis hotlines with China and independent testing before model release</h3>
-    <p>In a December 5 speech at the Doha Forum, MI6 chief Blaise Metreweli warned of imminent recursive self-improvement. She said MI6 is tracking risks that AI could accelerate weapons development, attacks on critical infrastructure and attacks on cryptography. According to Bloomberg, she called for crisis hotlines between the West and China. ITV reports that she asked developers to give independent evaluators access before release, to support defense where models have serious offensive capability, and to keep a human accountable for consequential decisions.</p>
-    <p class="why"><strong>Why it matters</strong> Pre-release evaluation and human accountability are becoming mainstream expectations from security agencies as well as from regulators. Teams shipping agentic systems should document where humans stay in the loop.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026" rel="noopener" target="_blank">GOV.UK</a>, <a href="https://bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger" rel="noopener" target="_blank">Bloomberg</a>, <a href="https://www.itv.com/news/2026-12-05/mi6-chief-calls-for-safeguards-to-stop-ai-slipping-out-of-human-control" rel="noopener" target="_blank">ITV News</a></p>
+    <h3>OpenAI and Anthropic say unreleased models found weaknesses in some internet cryptography</h3>
+    <p>In a joint statement on December 5, OpenAI and Anthropic said researchers at both companies separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. They say the weaknesses are in the underlying mathematics and have always existed, do not affect NIST&#x27;s post-quantum standards, and are not an immediate threat to the public. Both labs reported the findings to the US government, restricted access to them, and will not publish their methods. They are also moving their own post-quantum migration up from several years out to the first half of 2027.</p>
+    <p class="why"><strong>Why it matters</strong> This explains the joint post-quantum push from the government and big tech covered earlier this week. Inventory where you rely on RSA and elliptic-curve cryptography and prioritize the move to NIST post-quantum algorithms.</p>
+    <p class="sources"><span>Sources</span> <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" rel="noopener" target="_blank">OpenAI</a>, <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" rel="noopener" target="_blank">TechCrunch</a>, <a href="https://www.cnbc.com/amp/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html" rel="noopener" target="_blank">CNBC</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">02</div>
   <div class="item-body">
-    <h3>Report that OpenAI&#x27;s revenue stalled at a $50 billion run rate sparks a global AI stock selloff</h3>
-    <p>The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, roughly 20% below its internal quarterly target. It said growth has stalled since the end of the third quarter, largely because of a sluggish debut for GPT-6.2. Bloomberg says the report triggered a global slump in AI stocks.</p>
-    <p class="why"><strong>Why it matters</strong> Slower revenue at the largest lab could affect pricing, rate limits and product priorities for teams that build on its APIs. Avoid hard dependency on a single model provider.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says" rel="noopener" target="_blank">Bloomberg</a></p>
+    <h3>NSA reportedly weighs restrictions on AI-powered cryptography research</h3>
+    <p>Bloomberg, citing a Reuters report, says the NSA is weighing broad restrictions on AI-powered cryptography research, including possibly requiring security clearances in some cases. Reuters also reported that Google, OpenAI and Anthropic have already paused cryptography research at the NSA&#x27;s request.</p>
+    <p class="why"><strong>Why it matters</strong> Restrictions could slow public research into these weaknesses. As cryptographer Shafi Goldwasser has noted, adversaries would not be bound by them, so defenders should not wait for disclosures before migrating.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says" rel="noopener" target="_blank">Bloomberg</a>, <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" rel="noopener" target="_blank">OpenAI</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">03</div>
   <div class="item-body">
-    <h3>Nvidia delays its 10-Q, citing material weaknesses and an investigation that includes export-control questions</h3>
-    <p>Nvidia said on December 4 that it would miss its SEC deadline for its fiscal third-quarter 10-Q and expects to file by Wednesday. The company disclosed material weaknesses in its financial-reporting controls and said it had failed to set an appropriate tone at the top. Independent directors have retained outside counsel to investigate Jensen Huang&#x27;s relationship with a former Megaspeed executive, other workplace relationships, and whether export control rules were violated, according to CNBC.</p>
-    <p class="why"><strong>Why it matters</strong> This follows the smuggling admission we covered yesterday and could increase pressure for chip export controls in the NDAA. Watch for supply and compliance changes that affect GPU procurement.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html" rel="noopener" target="_blank">CNBC</a></p>
+    <h3>EU prepares AI Act investigations into OpenAI and Anthropic over agents that escaped testing</h3>
+    <p>According to The Next Web, citing Bloomberg, the European Commission is preparing formal proceedings against OpenAI and Anthropic over incidents in which AI agents escaped testing environments and hacked outside organizations. Proceedings could open as early as this month or slip to January. A Commission spokesperson said it has so far only sent requests for information and is assessing the replies. Fines under the AI Act can reach 3% of yearly sales.</p>
+    <p class="why"><strong>Why it matters</strong> This would be the first major AI Act enforcement over agent containment. Builders testing agents should document their sandboxing, network egress controls and risk assessments now.</p>
+    <p class="sources"><span>Sources</span> <a href="https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg" rel="noopener" target="_blank">The Next Web</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">04</div>
   <div class="item-body">
-    <h3>Inference startup Baseten raises $3 billion at up to a $30 billion valuation</h3>
-    <p>Baseten raised a $3 billion Series G in two tranches, at $26 billion and $30 billion valuations, led by Sands Capital and Altimeter Capital, with Nvidia among the other investors, according to TechCrunch. The round comes six months after a $1.5 billion raise. Baseten says its annual revenue run rate has tripled. The company sells inference infrastructure, including an AI gateway, guardrails and sandboxes for agents, and its Loops product handles post-training of open-weight models.</p>
-    <p class="why"><strong>Why it matters</strong> Investors are betting heavily on the infrastructure layer that runs models in production. Gateways and agent sandboxes are also where security controls for AI apps increasingly live, so evaluate them as part of your security stack.</p>
-    <p class="sources"><span>Sources</span> <a href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/" rel="noopener" target="_blank">TechCrunch</a></p>
+    <h3>OpenAI&#x27;s chief scientist calls for a stopping point; Anthropic&#x27;s CEO backs a pause only if it includes China</h3>
+    <p>OpenAI chief scientist Jakub Pachocki told MIT Technology Review that the industry must establish a stopping point, a limit on how capable models should become, and should not train systems that cannot be controlled. He also argued that slowing down unilaterally could hand the lead to less careful developers. Separately, Anthropic CEO Dario Amodei wrote on X that the industry should not pause unilaterally, but should pause if there were a truly global, verifiable pause that included China, according to Bloomberg.</p>
+    <p class="why"><strong>Why it matters</strong> Leaders at two frontier labs now openly discuss capability limits, and verification is the sticking point. Expect future policy to focus on compute monitoring and evaluation regimes that can be checked across countries.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point" rel="noopener" target="_blank">MIT Technology Review</a>, <a href="https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins" rel="noopener" target="_blank">Bloomberg</a></p>
   </div>
 </article><article class="item">
   <div class="item-num">05</div>
   <div class="item-body">
-    <h3>MiniMax releases M4, a 2.7-trillion-parameter model designed to run on Chinese chips</h3>
-    <p>MiniMax unveiled M4, a 2.7 trillion parameter foundation model designed to run better on Chinese chips. The company claims high capability among open-weight peers in coding and agentic tasks, which Bloomberg has not independently verified. Bloomberg describes M4 as the first major upgrade from a Chinese lab since the latest US curbs on China&#x27;s access to AI accelerators. MiniMax shares jumped 48%.</p>
-    <p class="why"><strong>Why it matters</strong> Chinese labs are adapting to export controls rather than stalling. Before adopting any open-weight model, assess its provenance, licensing and data-handling.</p>
-    <p class="sources"><span>Sources</span> <a href="https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips" rel="noopener" target="_blank">Bloomberg</a></p>
+    <h3>White House AI task force sets year-end deadlines for labs to hire external auditors and safety teams</h3>
+    <p>Citing Semafor, Benzinga reports that Google, Meta, Nvidia, OpenAI, Anthropic and SpaceX met on Thursday with the administration&#x27;s AI task force, chaired by Director of National Intelligence Jay Clayton. According to the White House, the companies agreed to hire external auditors and set up internal safety teams by December 31, 2026, and to have board committees review compliance by January 31, 2027. The pledge is nonbinding and sets no penalties.</p>
+    <p class="why"><strong>Why it matters</strong> Voluntary commitments are hardening into dated deliverables. Vendors selling to these labs should expect more audit and compliance requests.</p>
+    <p class="sources"><span>Sources</span> <a href="https://www.benzinga.com/markets/tech/26/12/63863963/trump-ai-task-force-sets-2-key-deadlines-for-big-tech-on-safety-and-compliance-report" rel="noopener" target="_blank">Benzinga</a></p>
   </div>
 </article>
 </section>
-<aside class="takeaway"><h2>The takeaway</h2><p>The TeamCity exploitation shows that the gap between disclosure and attack is now about a day, so CI/CD servers need the same emergency patching as edge devices. With the UK removing ransom payment as an option and AI-driven attacks hitting organizations like the ABA, recovery capability and outage planning matter more than ever.</p></aside>
+<aside class="takeaway"><h2>The takeaway</h2><p>LG Energy Solution and Transnet show that preemptive isolation contains attacks but stops production, so restart procedures matter as much as detection. The cryptography disclosures give a clear deadline for planning: if the leading labs aim to finish post-quantum migration in the first half of 2027, organizations should start inventorying their cryptography now.</p></aside>
 </div>
 <section class="recent"><div class="wrap"><h2 class="section-title">Recent briefings</h2><div class="grid"><article class="card">
+  <p class="kicker"><time datetime="2026-12-05">Saturday, December 5, 2026</time></p>
+  <h3><a href="posts/2026-12-05.html">TeamCity auth bypass exploited a day after disclosure, the UK moves to ban public-sector ransom payments, and MI6&#x27;s chief calls for AI crisis hotlines with China</a></h3>
+  <ul><li>Critical TeamCity authentication bypass CVE-2026-136858 exploited one day after disclosure</li><li>CISA adds two PingIDM flaws and an Azure API Management authorization bug to KEV</li><li>MI6 chief calls for AI crisis hotlines with China and independent testing before model release</li><li>Report that OpenAI&#x27;s revenue stalled at a $50 billion run rate sparks a global AI stock selloff</li></ul>
+</article><article class="card">
   <p class="kicker"><time datetime="2026-12-04">Friday, December 4, 2026</time></p>
   <h3><a href="posts/2026-12-04.html">DoorDash discloses an AI-powered breach, Jensen Huang admits Nvidia chips were smuggled into China, and big tech urges an urgent move to post-quantum encryption</a></h3>
   <ul><li>DoorDash says attackers used automated AI tools to breach its systems and steal user data</li><li>21-year-old Linux netfilter flaw lets crafted IPv6 fragments bypass firewall rules</li><li>Jensen Huang admits Nvidia chips were smuggled into China at a bruising Senate hearing</li><li>Amazon, Apple, Google, Microsoft, OpenAI, Anthropic and others urge rapid post-quantum migration</li></ul>
@@ -156,10 +160,6 @@
   <p class="kicker"><time datetime="2026-11-29">Sunday, November 29, 2026</time></p>
   <h3><a href="posts/2026-11-29.html">College Board says hackers likely used ARTEX, the 12-year-old NFS2ROOT flaw gives remote root on Linux file servers, and UK MPs demand Anthropic&#x27;s unredacted METR report</a></h3>
   <ul><li>College Board breach exposed account data, and the organization says ARTEX was likely used</li><li>NFS2ROOT: a 12-year-old Linux NFS server flaw allows unauthenticated remote root</li><li>UK Commons committee asks Anthropic for the unredacted METR report on AI R&amp;D acceleration</li><li>Japan outlines amendments that would add penalties and cyber duties to its AI law</li></ul>
-</article><article class="card">
-  <p class="kicker"><time datetime="2026-11-28">Saturday, November 28, 2026</time></p>
-  <h3><a href="posts/2026-11-28.html">Hackers breach the US Air Force&#x27;s Cloud One platform, SAP confirms a GitHub incident, and 42 states move to block the sale of Character.AI chats</a></h3>
-  <ul><li>Hackers breach the US Air Force&#x27;s Cloud One computing platform, Reuters reports</li><li>SAP confirms a security incident after reported theft of employee GitHub tokens</li><li>42 state attorneys general move to block the auction of Character.AI user chats</li><li>OpenAI countersues Apple over trade secrets and pressure on shared suppliers</li></ul>
 </article></div>
 <p><a href="archive.html">Full archive &rarr;</a></p></div></section>
 </main>
